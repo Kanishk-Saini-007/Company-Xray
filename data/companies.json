@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:05:22.313Z",
+ "generated": "2026-12-05T08:07:39.325Z",
  "companies": [
   {
    "id": "AAPL",
@@ -9812,20 +9812,20 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "HP INC. Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721725000071/",
-   "filed": "2025-12-10",
+   "source": "HP Inc. Form 10-K (SEC EDGAR)",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/",
+   "filed": "2026-12-04",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
    "totalOnly": true,
    "symbol": "HPQ",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 55295,
-     "prev": 53559,
-     "growth": 3.2
+     "cur": 60527,
+     "prev": 55295,
+     "growth": 9.5
     }
    ]
   },
