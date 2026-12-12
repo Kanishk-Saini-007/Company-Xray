@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:29:43.617Z",
+ "generated": "2026-12-12T09:50:31.637Z",
  "companies": [
   {
    "id": "AAPL",
@@ -6066,20 +6066,20 @@
    "exchange": "Nasdaq",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-26, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-25, total revenue only (no product or segment split)",
    "periodType": "year",
    "source": "APPLIED MATERIALS INC /DE Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/",
-   "filed": "2025-12-12",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/",
+   "filed": "2026-12-11",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
    "totalOnly": true,
    "symbol": "AMAT",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 28368,
-     "prev": 27176,
-     "growth": 4.4
+     "cur": 34446,
+     "prev": 28368,
+     "growth": 21.4
     }
    ]
   },
@@ -8612,7 +8612,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-09-30, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "Emerson Electric Co. Form 10-K (SEC EDGAR)",
+   "source": "EMERSON ELECTRIC CO. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/",
    "filed": "2026-11-09",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
@@ -10916,7 +10916,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-01-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "KROGER CO Form 10-K (SEC EDGAR)",
+   "source": "Kroger Co. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/",
    "filed": "2026-03-31",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Consumer Staples.",
