@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:04:54.348Z",
+ "generated": "2026-12-15T14:23:12.392Z",
  "companies": [
   {
    "id": "AAPL",
@@ -8804,7 +8804,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "THE BANK OF NEW YORK MELLON CORPORATION Form 10-K (SEC EDGAR)",
+   "source": "Bank of New York Mellon Corp Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/",
    "filed": "2026-02-25",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Financials.",
@@ -14012,7 +14012,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "EQT CORPORATION Form 10-K (SEC EDGAR)",
+   "source": "EQT Corp Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/33213/000003321326000018/",
    "filed": "2026-02-18",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Energy.",
@@ -26852,7 +26852,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-06-30, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "Super Micro Computer, Inc. Form 10-K (SEC EDGAR)",
+   "source": "SUPER MICRO COMPUTER, INC. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/",
    "filed": "2026-08-31",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
