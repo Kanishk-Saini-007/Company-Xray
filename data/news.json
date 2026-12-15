@@ -1,828 +1,828 @@
 {
- "generated": "2026-12-14T22:15:42.287Z",
+ "generated": "2026-12-15T16:39:09.651Z",
  "items": [
   {
-   "title": "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar",
-   "link": "https://www.livemint.com/market/emergingmarket-currencies-slip-as-fed-rate-path-boosts-dollar-11797285491645.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T21:58:11.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
-   "summary": "Most emerging-market currencies weakened against the dollar as expectations the Federal Reserve will continue to hike rates weighed on risk assets.",
-   "tags": []
-  },
-  {
-   "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-14T21:56:04.000Z",
+   "time": "2026-12-15T16:37:59.000Z",
    "img": null,
-   "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-   "tags": [
-    "ORCL"
-   ]
-  },
-  {
-   "title": "Judge dismisses criminal leak case against James Comey",
-   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T21:45:50.000Z",
-   "img": null,
-   "summary": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-   "tags": []
-  },
-  {
-   "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-   "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T21:28:44.000Z",
-   "img": null,
-   "summary": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
-   "tags": []
-  },
-  {
-   "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T21:18:33.000Z",
-   "img": null,
-   "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-   "tags": []
-  },
-  {
-   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-   "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T21:13:44.000Z",
-   "img": null,
-   "summary": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
-   "tags": []
-  },
-  {
-   "title": "Should you skip your employer's 401(k)? Here's what financial planners say",
-   "link": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T21:13:38.000Z",
-   "img": null,
-   "summary": "The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it's probably still worth contributing.",
-   "tags": []
-  },
-  {
-   "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-   "link": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T20:12:53.000Z",
-   "img": null,
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "tags": []
-  },
-  {
-   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T20:12:47.000Z",
-   "img": null,
-   "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-   "tags": []
-  },
-  {
-   "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-   "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T19:47:54.000Z",
-   "img": null,
-   "summary": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
-   "tags": []
-  },
-  {
-   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-   "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T19:46:06.000Z",
-   "img": null,
-   "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-   "tags": [
-    "AAPL"
-   ]
-  },
-  {
-   "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-   "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T19:43:22.000Z",
-   "img": null,
-   "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
-   "tags": []
-  },
-  {
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T19:41:38.000Z",
-   "img": null,
-   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-   "tags": []
-  },
-  {
-   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-   "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T19:40:23.000Z",
-   "img": null,
-   "summary": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
-   "tags": []
-  },
-  {
-   "title": "Aluminium market has sleepwalked into current LME crisis: Andy Home",
-   "link": "https://www.livemint.com/market/aluminium-market-has-sleepwalked-into-current-lme-crisis-andy-home-11797276882275.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T19:34:41.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
-   "summary": "METALS-ALUMINIUM/AHOME (ROI, COLUMN, PIX, GRAPHICS):ROI-Aluminium market has sleepwalked into current LME crisis: Andy Home",
-   "tags": []
-  },
-  {
-   "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-   "link": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T19:34:37.000Z",
-   "img": null,
-   "summary": "Options traders see big moves for Monday's earnings. Here are the trades",
-   "tags": [
-    "ORCL"
-   ]
-  },
-  {
-   "title": "Wheat hits contract lows as dollar climbs; soybeans, corn slip",
-   "link": "https://www.livemint.com/market/wheat-hits-contract-lows-as-dollar-climbs-soybeans-corn-slip-11797276383103.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T19:26:22.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
-   "summary": "GLOBAL-GRAINS/ (UPDATE 2):GRAINS-Wheat hits contract lows as dollar climbs; soybeans, corn slip",
-   "tags": []
-  },
-  {
-   "title": "Boeing to cut more than 800 workers in Washington state",
-   "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T19:25:52.000Z",
-   "img": null,
-   "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
-   "tags": [
-    "BA"
-   ]
-  },
-  {
-   "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
-   "link": "https://www.livemint.com/market/gold-falls-on-dollar-strength-higher-energy-prices-stir-hawkish-fed-bets-11797276006963.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T19:20:06.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
-   "summary": "GLOBAL-PRECIOUS:Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
-   "tags": []
-  },
-  {
-   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T18:46:10.000Z",
-   "img": null,
-   "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-   "tags": []
-  },
-  {
-   "title": "Lalbaba Engineering’s  ₹967-cr IPO has its allotment on Dec 15 - check listing date, FY26 revenue, profit & key details",
-   "link": "https://www.livemint.com/market/ipo/lalbaba-engineering-s-967-cr-ipo-has-its-allotment-on-dec-15-check-listing-date-fy26-revenue-profit-key-detai-11797270817455.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T18:29:08.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/AI_1797271867730_zzgm_1797271867880_IZE9_eb95dd55-f50a-49bd-9289-709a72fc1483_h11U.png",
-   "summary": "Lalbaba Engineering’s  ₹967-crore IPO was subscribed 62.71 times. Allotment is expected on December 15, with shares tentatively set to list on December 17. The issue includes a  ₹680-crore fresh share sale and a  ₹287-cr",
-   "tags": []
-  },
-  {
-   "title": "Tesla shares surge 6% after last week's sharp sell-off; two key factors lift investor optimism",
-   "link": "https://www.livemint.com/market/stock-market-news/tesla-shares-surge-6-after-last-weeks-sharp-sell-off-two-key-factors-lift-investor-optimism-11797270784686.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T18:26:22.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/im-27666431_1797209845643_qSBy_1797270984372_cq8l_ed58d03c-6ec0-4fe8-bab6-1e0fa169afbc_pfn7.jpg",
-   "summary": "Tesla shares rose 6% after its website listed China among markets eligible for monthly supervised FSD subscriptions. The listing does not confirm the service is available there: the Chinese site still showed a one-time p",
+   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
    "tags": [
     "TSLA"
    ]
   },
   {
-   "title": "What is 23/5 stock trading that US markets are moving towards? What does it mean for investors, and could India follow?",
-   "link": "https://www.livemint.com/market/what-is-23-5-stock-trading-that-us-markets-are-moving-towards-what-does-it-mean-for-investors-and-could-india-follow-11797269814738.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T18:02:17.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/US-ECONOMY-MARKETS-15_1797270609878_Ox8i_1797270622345_gf34_7ab1e48a-c6dd-4cbf-a543-e9486540c2f0_Y0wy.jpg",
-   "summary": "Five US stock exchanges have moved towards a 23×5 trading system, allowing investors to trade shares for 23 hours a day, five days a week. The move could make US equities more accessible to Indian investors, but could In",
-   "tags": []
-  },
-  {
-   "title": "35% upside potential! Motilal Oswal initiates coverage on newly listed stock with  ₹2,550 target; should you buy?",
-   "link": "https://www.livemint.com/market/stock-market-news/35-upside-potential-motilal-oswal-initiates-coverage-on-newly-listed-stock-with-rs-2-550-target-should-you-buy-11797266181252.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T17:57:59.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Stocks_to_buy_1797266743185_r25m_1797266749578_teuC_8a4f8473-2d95-416d-9c23-eee0a6ddfd30_FO0k.png",
-   "summary": "Motilal Oswal initiated coverage of EAAA India Alternatives with a BUY rating and a  ₹2,550 target, implying about 35% upside. It expects fee-paying assets under management to double to  ₹92,900 crore by FY29E, supported",
-   "tags": []
-  },
-  {
-   "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-14T17:52:09.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
-   "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-   "tags": []
-  },
-  {
-   "title": "MCX gold prices in India fall for third day, down  ₹2,000 per 10 grams. Is  ₹1.23 lakh the next crucial support?",
-   "link": "https://www.livemint.com/market/commodities/mcx-gold-prices-in-india-fall-for-third-day-down-rs-2-000-per-10-grams-is-rs-1-23-lakh-the-next-crucial-support-11797265282980.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T16:33:24.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Gold_and_Silver_Market_Drop_1797265520701_XNK9_1797265530013_4Q4Z_824e831f-cb77-4beb-8327-acd1cd4ed68d_3gfy.png",
-   "summary": "Gold and silver prices fell for a third session on the MCX, extending last week’s losses. A rising dollar, expectations of interest-rate increases by major central banks and a stronger rupee added pressure.",
-   "tags": []
-  },
-  {
-   "title": "Gold vs oil vs Dollar in 2026: How Iran war upended forecasts and reshaped global markets for investors worldwide",
-   "link": "https://www.livemint.com/market/commodities/oil-gold-vs-dollar-in-2026-how-the-iran-war-upended-forecasts-and-reshaped-global-markets-for-investors-worldwide-11797259886027.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T16:11:15.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/AI_1797264478590_5fcV_1797264478743_cypq_bcd0c787-fd3f-44ec-874c-18763dde3510_UAnr.png",
-   "summary": "The US-Israel war on Iran upended 2026 forecasts for oil, gold and the dollar. Brent surged above expectations after disruptions to the Strait of Hormuz, while investors sought safety in the dollar. Gold fell short of fo",
-   "tags": []
-  },
-  {
-   "title": "Surging demand for office space gives new life to the Chrysler Building",
-   "link": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
+   "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+   "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-14T15:54:20.000Z",
+   "time": "2026-12-15T16:17:11.000Z",
    "img": null,
-   "summary": "The Chrysler Building is getting a $100 million glow-up under its new owner, with hopes that soaring demand for office space restores the building's glory.",
+   "summary": "Perimeter Compute announced $41 million in seed funding to expand. The company essentially turns offices, hotels and warehouses into mini data centers.",
    "tags": []
   },
   {
-   "title": "SEBI reportedly plans regulated pre-IPO trading: Will investors finally get an alternative to the grey market?",
-   "link": "https://www.livemint.com/market/stock-market-news/sebi-reportedly-plans-regulated-pre-ipo-trading-will-investors-finally-get-an-alternative-to-the-grey-market-11797259205491.html",
+   "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+   "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T16:13:49.000Z",
+   "img": null,
+   "summary": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
+   "tags": []
+  },
+  {
+   "title": "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 — what its 3 scenarios mean for investors",
+   "link": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-kotak-neo-sees-yellow-metal-rising-to-4-450-what-its-3-scenarios-mean-for-investors-11797346194616.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T15:48:36.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/SEBI_Pre-IPO_Trading_Explained_1797261489531_VryA_1797261498053_crYF_5b7b01cb-bc7e-469b-ac58-b6a29a217c46_7iSQ.png",
-   "summary": "SEBI is developing a framework for regulated trading in pre-IPO shares, aiming to offer investors a transparent alternative to the grey market without undermining stock exchange listings.",
+   "time": "2026-12-15T16:05:05.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/goldsilver_1797346238513_vAtU_1797346261194_SIVH_64eb7041-679d-4108-993a-693149ab6214_1Fvg.jpg",
+   "summary": "The brokerage maintains a positive outlook on bullion despite the recent correction; gold could climb to $5,100 per ounce in a bull-case scenario, while a bearish outlook puts prices at $3,250.",
    "tags": []
   },
   {
-   "title": "Trade wars, real wars and the economics of the G20",
-   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+   "title": "Families rethink festive spend as budgets tighten",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&at_campaign=rss",
    "src": "BBC News",
    "region": "World",
-   "time": "2026-12-14T15:44:55.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d4/live/231a55b0-f7d1-11f1-a11e-7d1d67700488.jpg",
-   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+   "time": "2026-12-15T15:59:28.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa7/live/56e58980-f87d-11f1-9aef-8f395e25563d.jpg",
+   "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
    "tags": []
   },
   {
-   "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T15:37:55.000Z",
-   "img": null,
-   "summary": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and technological strengths,",
-   "tags": []
-  },
-  {
-   "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
-   "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+   "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+   "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-14T15:27:46.000Z",
+   "time": "2026-12-15T15:52:18.000Z",
    "img": null,
-   "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+   "summary": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
    "tags": []
   },
   {
-   "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-   "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+   "title": "Bonus share alert: Small-cap stock to give 1 share for every share held; delivers 252% return in 3 yrs - Do you own it?",
+   "link": "https://www.livemint.com/market/stock-market-news/bonus-share-alert-small-cap-stock-to-give-1-share-for-every-share-held-delivers-252-return-in-3-yrs-do-you-own-it-11797347928708.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T15:46:12.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Bonus_Issue_Date_Alert_1797349454168_rU8p_1797349476779_UJIE_d0b4b3f3-ed9b-4ccc-89e1-780339eda73c_iPKm.png",
+   "summary": "Choice International has set December 18 as the record date for its 1:1 bonus issue. Investors must buy shares by December 17 to qualify. The stock closed 1.5% higher at  ₹779.15 on Tuesday and has gained 10.9% in six mo",
+   "tags": []
+  },
+  {
+   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-14T14:40:55.000Z",
+   "time": "2026-12-15T15:45:20.000Z",
    "img": null,
-   "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
-   "tags": []
-  },
-  {
-   "title": "Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-us-stocks-open-muted-as-ai-sector-seesaws-after-losses/articleshow/136732099.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T14:39:52.000Z",
-   "img": null,
-   "summary": "Wall Street's main indexes climbed on Monday as technology and semiconductor shares rebounded from last week's declines. Investors revisited concerns over AI spending and financing ahead of results from Micron and Oracle",
-   "tags": []
-  },
-  {
-   "title": "What's happening with BP's sell-off in the North Sea?",
-   "link": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-14T14:38:35.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4a2/live/0b953ba0-f7ca-11f1-a177-cdd300155b36.jpg",
-   "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
-   "tags": []
-  },
-  {
-   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "src": "CNBC",
-   "region": "US",
-   "time": "2026-12-14T14:35:08.000Z",
-   "img": null,
-   "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+   "summary": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
    "tags": [
-    "JPM"
+    "PFE"
    ]
   },
   {
-   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-   "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-14T14:32:45.000Z",
+   "time": "2026-12-15T15:45:12.000Z",
    "img": null,
-   "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+   "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
    "tags": []
   },
   {
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "src": "CNBC",
-   "region": "US",
-   "time": "2026-12-14T14:31:33.000Z",
-   "img": null,
-   "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-   "tags": []
-  },
-  {
-   "title": "Oracle stock: How much do investors need to earn $500 a month in dividends ahead of Q2 earnings? stock down 50% in 2026",
-   "link": "https://www.livemint.com/market/stock-market-news/oracle-stock-how-much-do-investors-need-to-earn-500-a-month-in-dividends-ahead-of-q2-earnings-stock-down-50-in-2026-11797257129787.html",
+   "title": "India-EU FTA: Can textile, IT, pharma and chemical stocks emerge as big gainers from landmark trade agreement? Analysis",
+   "link": "https://www.livemint.com/market/stock-market-news/indiaeu-fta-can-textile-it-pharma-and-chemical-stocks-emerge-as-big-gainers-from-landmark-trade-agreement-analysis-11797346457865.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T14:26:19.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Oracle_Earnings_1797258190822_MsO6_1797258195852_sadK_dd9d124b-b30b-46c4-9ace-a76d4aa38b34_eDlz.png",
-   "summary": "Oracle shares are down 50% in 2026 and nearly 72% below their September 2025 record high after a recent sell-off erased some gains. Ahead of its quarterly results, investors are weighing its 2.06% dividend yield; analyst",
+   "time": "2026-12-15T15:42:27.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Trade_deal_1797349288666_SEgY_1797349307167_zhcC_f76ecad0-8c0e-4333-8354-ab9025645e99_okbS.png",
+   "summary": "After nearly two decades of negotiations, India and the EU finalised a landmark trade agreement expected to take effect in 2027. It aims to expand trade between the partners, boost Indian exports and gradually reduce Ind",
+   "tags": []
+  },
+  {
+   "title": "Mis-sold car finance scheme scrapped - what happens now?",
+   "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T15:22:51.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dde/live/4bb46620-f897-11f1-a11e-7d1d67700488.jpg",
+   "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+   "tags": []
+  },
+  {
+   "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T15:14:24.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png",
+   "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+   "tags": []
+  },
+  {
+   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T15:06:25.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+   "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+   "tags": []
+  },
+  {
+   "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T14:51:50.000Z",
+   "img": null,
+   "summary": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could prompt asset sales,",
+   "tags": []
+  },
+  {
+   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T14:43:24.000Z",
+   "img": null,
+   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+   "tags": []
+  },
+  {
+   "title": "US stocks waver as Oracle rally offsets losses in financial and healthcare shares",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-as-oracle-results-rekindle-ai-trade/articleshow/136762815.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T14:37:53.000Z",
+   "img": null,
+   "summary": "Wall Street traded mixed Tuesday as Oracle's 9.4% rally, following an upbeat revenue outlook and $42 billion in contracts with Google and Meta, offset losses in financial and healthcare shares. Technology stocks advanced",
    "tags": [
     "ORCL"
    ]
   },
   {
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "title": "Car finance compensation scheme axed - how does it affect you?",
+   "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T14:30:22.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0492/live/d6c616f0-f87e-11f1-a11e-7d1d67700488.jpg",
+   "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+   "tags": []
+  },
+  {
+   "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
+   "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-14T14:21:00.000Z",
+   "time": "2026-12-15T14:30:21.000Z",
    "img": null,
-   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+   "summary": "Longer-dated Treasury yields rose slightly following the latest producer price inflation report.",
    "tags": []
   },
   {
-   "title": "Nifty prediction for tomorrow, December 15: 26,000 a stiff resistance; can bulls trigger a breakout?",
-   "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-15-26-000-a-stiff-resistance-can-bulls-trigger-a-breakout-11797256241933.html",
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T14:28:59.000Z",
+   "img": null,
+   "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "tags": []
+  },
+  {
+   "title": "We're buying more of a newer position as the market enters oversold territory",
+   "link": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T14:27:57.000Z",
+   "img": null,
+   "summary": "Our discipline dictates that when the S&P Oscillator breaches the minus-4% threshold, we look for some buy opportunities.",
+   "tags": []
+  },
+  {
+   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+   "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T14:25:53.000Z",
+   "img": null,
+   "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+   "tags": []
+  },
+  {
+   "title": "Nifty prediction for tomorrow by experts, Dec16: Gap up or down? Bulls hover near 26K; LG, JSW Infra top stocks to buy",
+   "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-by-experts-dec16-gap-up-or-down-bulls-hover-near-26k-lg-jsw-infra-top-stocks-to-buy-11797343083027.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T13:57:32.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/nifty_prediction_dec_15_1797256545070_NNzq_1797256557628_ots2_cd6b617a-7e9b-4065-9ef8-dcd45424ef1d_KvfB.jpg",
-   "summary": "Nifty prediction for tomorrow: Experts said that the Nifty index is likely to remain range-bound in the near term. 25,800 to 25,770 range serves as immediate support for the Nifty index, while 26,050 to 26,080 zone remai",
+   "time": "2026-12-15T14:17:50.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/nifty_prediction_dec16_1797343865981_yhDL_1797343875341_yE95_ecbdddc8-aca1-4531-a43d-0fcebf6a8f6a_6JBz.jpg",
+   "summary": "Nifty prediction for tomorrow, December 16: Markets experts said that Nifty is likely to remain in consolidation mode in the short term. Nifty said that 25,800 to 25,770 zone will act as immediate support, while 26,000 t",
    "tags": []
   },
   {
-   "title": "Svatantra Microfin IPO: Ananya Birla’s microlender sets  ₹104– ₹110 price band for  ₹2,115 crore issue",
-   "link": "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-ananya-birla-s-microlender-sets-104-110-price-band-for-2-115-crore-issue-11797255378059.html",
+   "title": "Call to raise GST on gold: Kotak flags unofficial import surge as higher customs duty fails to check demand",
+   "link": "https://www.livemint.com/market/commodities/call-to-raise-gst-on-gold-kotak-flags-unofficial-import-surge-as-higher-customs-duty-fails-to-check-demand-11797341963657.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T13:53:14.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/ANI-20261211271-0_1797255737698_pNld_1797255768752_GRHU_f79eae9e-0c4e-484d-85be-f01f170bdc91_ivMW.jpg",
-   "summary": "Retail investors can bid for a minimum of one lot comprising 136 shares, which translates to an investment of  ₹14,960 at the top end of the  ₹104– ₹110 price band.",
+   "time": "2026-12-15T14:16:59.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/gold5_1797342096007_9OGN_1797342129916_wnTq_f1ff751d-f303-4e59-a093-43ecd5bf88ac_pmiU.jpg",
+   "summary": "Unofficial gold imports may have touched 50 tonnes, worth $6 billion, in Q3 2026; a brokerage suggests raising GST on gold to the high single digits.",
    "tags": []
   },
   {
-   "title": "Radhakishan Damani’s DMart, India Gate rice maker KRBL stocks in focus tomorrow as FSSAI flags irregularities - Details",
-   "link": "https://www.livemint.com/market/stock-market-news/radhakishan-damani-s-dmart-india-gate-rice-maker-krbl-stocks-in-focus-tomorrow-as-fssai-flags-irregularities-details-11797250974967.html",
+   "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T14:11:38.000Z",
+   "img": null,
+   "summary": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+   "tags": []
+  },
+  {
+   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T14:07:49.000Z",
+   "img": null,
+   "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+   "tags": []
+  },
+  {
+   "title": "Tesla's self-driving system approved for whole of EU",
+   "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T14:06:38.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+   "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+   "tags": [
+    "TSLA"
+   ]
+  },
+  {
+   "title": "Nifty 50 at 32,200 in 2027? Kotak Neo identifies two key factors that could drive the index higher in bull case",
+   "link": "https://www.livemint.com/market/stock-market-news/nifty-50-at-32-200-in-2027-kotak-neo-identifies-two-key-factors-that-could-drive-the-index-higher-in-bull-case-11797341446208.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T13:15:37.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Food_Safety_1797254070107_P0Px_1797254087485_OlBg_b193258d-b0cf-4fd3-851a-1af5d5f02f72_XzMZ.png",
-   "summary": "FSSAI reportedly flagged testing irregularities involving DMart’s Premia rice flour and KRBL’s India Gate Basmati rice. Premia samples were declared unsafe after chlorpyrifos exceeded limits, while KRBL was directed to r",
+   "time": "2026-12-15T14:03:49.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/NSE_bulls_1797341702184_nXoc_1797341722955_hMAh_79d0e46f-6ba5-4100-9467-336fd49f5dce_0F7w.png",
+   "summary": "After a volatile 2026, Indian equities rebounded in November. Kotak Neo expects earnings growth and resilient domestic demand to support markets in 2027, projecting Nifty 50 at 28,980 by December. Geopolitics, oil prices",
    "tags": []
   },
   {
-   "title": "US Stock Market Highlights: Dow plunges 400 pts, Nasdaq over 1% as AI concerns linger",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-broadcom-micron-marvell-technology-coreweave-anthopic-tesla-rhythm-pharmaceuticals-astrazeneca-ai-stocks-producer-inflation-retail-sales-federal-reserve-interest-rate-treasury-yield-earnings-news-14th-december-2026/liveblog/136729745.cms",
+   "title": "Mphasis shares: Mid-cap IT stock jumps 4%; among top OI gainers in stock market today; should you buy or wait for dip?",
+   "link": "https://www.livemint.com/market/stock-market-news/mphasis-shares-mid-cap-it-stock-jumps-4-among-top-oi-gainers-in-stock-market-today-should-you-buy-or-wait-for-dip-11797342771988.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T13:58:56.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Mphasis_Share_Price_Outlook_1797342961233_IlK2_1797342969200_BNiX_299004ed-fe76-4ae4-bfa7-f1273d23e6a9_yPLJ.png",
+   "summary": "Mphasis shares rose 4.05% to  ₹2,518.25 on Tuesday, extending gains despite a subdued market. Open interest increased 12.55%, alongside higher trading volumes.",
+   "tags": []
+  },
+  {
+   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T13:58:14.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
+   "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+   "tags": []
+  },
+  {
+   "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T13:46:54.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
+   "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+   "tags": []
+  },
+  {
+   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T13:46:00.000Z",
+   "img": null,
+   "summary": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+   "tags": []
+  },
+  {
+   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+   "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T13:43:57.000Z",
+   "img": null,
+   "summary": "Canada’s inflation slowed to 2.4% in November as gasoline prices fell, strengthening the case for the Bank of Canada to hold rates steady on Jan. 27.",
+   "tags": []
+  },
+  {
+   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T13:40:37.000Z",
+   "img": null,
+   "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+   "tags": [
+    "AAPL"
+   ]
+  },
+  {
+   "title": "UK electric vehicle sales target to be cut by government",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T13:31:51.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
+   "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+   "tags": []
+  },
+  {
+   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+   "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T13:30:01.000Z",
+   "img": null,
+   "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+   "tags": []
+  },
+  {
+   "title": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
    "src": "Economic Times",
    "region": "India",
-   "time": "2026-12-14T13:08:43.000Z",
+   "time": "2026-12-15T13:29:01.000Z",
+   "img": null,
+   "summary": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-b",
+   "tags": []
+  },
+  {
+   "title": "Infosys Q3 quarterly results FY 2027 date and time: IT major's December quarter earning schedule out; stock down 28% YTD",
+   "link": "https://www.livemint.com/market/stock-market-news/infosys-q3-quarterly-results-fy-2027-date-and-time-it-majors-december-quarter-earning-schedule-out-stock-down-28-ytd-11797338034380.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T13:24:11.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/infosys_q3_result_date_1797340942030_QuTk_1797340952948_GOEP_1258716a-e7fe-4f4e-8ae4-2806d2162de7_rFIO.jpg",
+   "summary": "Infosys Q3 results date 2027: Infosys has announced that a board meeting will take place on January 12 and 13 to approve the financial results for the December quarter. Infosys results will be announced on January 13 aft",
+   "tags": [
+    "INFY"
+   ]
+  },
+  {
+   "title": "US Stock Market Live Updates: US stocks waver as AI profit concerns, inflation weigh on sentiment",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-oracle-nvidia-tesla-microsoft-alphabet-cloudflare-mic-ron-broadcom-ai-stocks-earnings-treasury-yields-federal-reserve-inflation-news-15th-december-2026/liveblog/136760477.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T13:10:39.000Z",
    "img": null,
    "summary": "",
+   "tags": []
+  },
+  {
+   "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-15T13:07:23.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
+   "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+   "tags": []
+  },
+  {
+   "title": "Dalal Street's unlikely winner! BSE shares rally 53% in a year as Sensex slips into red - Will rally continue in 2027?",
+   "link": "https://www.livemint.com/market/stock-market-news/dalal-streets-unlikely-winner-bse-shares-rally-53-in-a-year-as-sensex-slips-into-red-will-rally-continue-in-2027-11797336832448.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T13:05:51.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/esgshah_1797339772218_Yfv2_1797339789432_fbRR_8b1ba1f4-2b7b-4e2d-b63d-fd7cef99a9da_1vXS.png",
+   "summary": "BSE shares surged 54.49% year to date, making the exchange a standout performer as Sensex and other major sectors struggled. Strong derivatives growth and improving margins supported the rally.",
+   "tags": []
+  },
+  {
+   "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T12:55:07.000Z",
+   "img": null,
+   "summary": "The US Federal Reserve’s 25-basis-point rate hike and signal of two further increases in 2027 reinforce its inflation-fighting stance. Higher-for-longer rates could strengthen the dollar, lift bond yields and pressure go",
+   "tags": []
+  },
+  {
+   "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+   "link": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T12:45:08.000Z",
+   "img": null,
+   "summary": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
+   "tags": []
+  },
+  {
+   "title": "After 1,264% rally in 7 years, this PSU stock eyes eighth straight annual gain; Geojit sees more upside. Should you buy?",
+   "link": "https://www.livemint.com/market/stock-market-news/after-1-264-rally-in-7-years-this-psu-stock-eyes-eighth-straight-annual-gain-geojit-sees-more-upside-should-you-buy-11797337761285.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T12:41:06.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/PSU_Growth_1797338332388_oRIP_1797338338646_0lHT_019f54e7-4810-45c5-948a-b98d1dfd7a81_ZucZ.png",
+   "summary": "Geojit remains positive on Bharat Electronics, citing 26% first-half FY27 revenue growth, a  ₹68,717 crore order backlog and prospects for major QRSAM and NGC awards. BEL reiterated guidance for over 15% revenue growth a",
+   "tags": []
+  },
+  {
+   "title": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T12:35:18.000Z",
+   "img": null,
+   "summary": "Grasim Industries said BlackRock’s infrastructure fund will invest a further 15 billion rupees in Aditya Birla Renewables, while Grasim will contribute another 6 billion rupees, according to a company filing. The funding",
+   "tags": [
+    "BLK"
+   ]
+  },
+  {
+   "title": "Gold loan worries hit bank stocks: 360 ONE Capital lists 2 banking stocks to buy - Karur Vysya Bank, City Union Bank",
+   "link": "https://www.livemint.com/market/stock-market-news/gold-loan-worries-hit-bank-stocks-360-one-capital-lists-2-banking-stocks-to-buy-karur-vysya-bank-city-union-bank-11797325032940.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T12:34:11.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Gold_Loans_Bank_Stock_and_Market_Signals_179732533_1797325351527_7nnw_1797325351794_xURu_149ebf8f-2e52-43f6-8166-31ff8fc8af63_Kl0r.png",
+   "summary": "Gold’s 29% decline from its January 2026 peak has raised concerns about gold-loan growth and collateral risks. Brokerage 360 ONE Capital remains bullish on Karur Vysya Bank and City Union Bank, citing conservative loan-t",
+   "tags": []
+  },
+  {
+   "title": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields",
+   "link": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T12:32:19.000Z",
+   "img": null,
+   "summary": "Indian government bonds rose Tuesday, with benchmark yields easing as crude and Treasury yields softened. Benchmark yield ended at 7.1934%, its lowest in three weeks after shedding six basis points. Brent prices fell ami",
+   "tags": []
+  },
+  {
+   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "link": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T12:24:43.000Z",
+   "img": null,
+   "summary": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
+   "tags": []
+  },
+  {
+   "title": "India-US Trade Deal: Apex Foods, Coastal Corp rally up to 11%; What investors should know before buying shrimp stocks",
+   "link": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-apex-foods-coastal-corp-rally-up-to-11-what-investors-should-know-before-buying-shrimp-stocks-11797335267695.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T12:22:58.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/apex_frozen_foods_share_price_1797336580024_ih9N_1797336609034_WPcx_de25f5b1-0de3-456b-bd87-dc5d7588bf13_JMKH.jpeg",
+   "summary": "Apex Frozen Foods, Coastal Corporation share price: Shrimp stocks rallied up to 11 per cent after the India-US trade deal announcement raised hopes of improved market access and tariff relief for Indian exporters",
+   "tags": []
+  },
+  {
+   "title": "Where is Sunil Singhania betting? Adroit Industries, Caliber Mining and other key holdings",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/where-is-sunil-singhania-betting-adroit-industries-caliber-mining-and-other-key-holdings/slideshow/136759024.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T12:20:43.000Z",
+   "img": null,
+   "summary": "Ace investor Sunil Singhania's portfolio includes stakes in Adroit Industries, Caliber Mining and Paramount Communications, among other smallcap companies. Here is a look at his latest disclosed holdings.",
+   "tags": []
+  },
+  {
+   "title": "Sun Pharma, Eicher Motors, HDFC Life shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+   "link": "https://www.livemint.com/market/stock-market-news/sun-pharma-eicher-motors-hdfc-life-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11797333618902.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T12:02:12.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Jay_Thakkar_1788926097718_2adc4cd4-40c7-4308-9dad-_1797335993741_MHrT_1797335993938_2Zji_46ed6082-64d0-457c-bf09-4222888dfce2_tdie.png",
+   "summary": "The Sensex fell 142.64 points to 84,459.91 and the Nifty 50 dropped 30.90 points to 25,900.60 on Tuesday, pressured by inflation and weak global markets. An ICICI Securities analyst recommended Sun Pharma, Eicher Motors ",
+   "tags": []
+  },
+  {
+   "title": "PSU dividend king: ONGC, BPCL, Indian Oil or Chennai Petro: Who pays more and raises dividends consistently?",
+   "link": "https://www.livemint.com/market/stock-market-news/psu-dividend-king-ongc-bpcl-indian-oil-or-chennai-petro-which-oil-gas-psu-pays-most-keeps-raising-dividend-11797335261081.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T11:53:03.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/PSU_Dividend_Kings__Oil_Giants_Rise_1797335461572_1Gfh_1797335471466_JVsy_c47700d8-6f14-461a-9f24-91d16bb60212_1D5d.png",
+   "summary": "FY26 dividend payouts varied widely among oil and gas PSUs: Chennai Petroleum paid  ₹62 per share, BPCL  ₹17.50, ONGC  ₹13.30 and Indian Oil  ₹8.30",
+   "tags": []
+  },
+  {
+   "title": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T11:52:16.000Z",
+   "img": null,
+   "summary": "Ananya Birla-founded Svatantra Microfin is launching a Rs 2,115-crore IPO from December 16-18, with a price band of Rs 104-110. India's second-largest NBFC-MFI aims to strengthen capital, expand lending and improve its m",
+   "tags": []
+  },
+  {
+   "title": "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-5-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136756806.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T11:25:19.000Z",
+   "img": null,
+   "summary": "Five BSE 150 MidCap stocks, including Container Corporation, NLC India, Patanjali Foods, Supreme Industries and Vishal Mega Mart, hit fresh 52-week lows on Tuesday as the Sensex declined 143 points amid persistent sellin",
+   "tags": []
+  },
+  {
+   "title": "US Stock Markets Today: Dow Jones, S&P 500, Nasdaq futures jump over 1% as investors await wholesale inflation data",
+   "link": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-dow-jones-s-p-500-nasdaq-futures-jump-over-1-as-investors-await-wholesale-inflation-data-11797331864219.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T11:12:32.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/US_Stock_Markets_Today_1797332596096_IMuI_1797332601433_UVON_71ca5f08-fdc9-4945-8abb-736bcaa2cebf_EzmJ.png",
+   "summary": "US stock futures jumped over 1 per cent on Tuesday as investors awaited the November PPI report for clues on the Federal Reserve's interest rate trajectory. Could a hotter-than-expected reading trigger further selling in",
    "tags": [
     "DOW"
    ]
   },
   {
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T13:08:20.000Z",
-   "img": null,
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "title": "Multibagger Lokesh Machines shares surge 10% on heavy volumes, rally over 125% in 2026; what's driving the gains?",
+   "link": "https://www.livemint.com/market/stock-market-news/multibagger-lokesh-machines-shares-surge-10-on-heavy-volumes-rally-over-125-in-2026-whats-driving-the-gains-11797331765101.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T11:12:11.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Bulls_22_1797332658110_izzS_1797332666261_5u95_0ed99d06-1b69-4ae9-83c5-fac2323619d0_qNY4.png",
+   "summary": "Lokesh Machines shares jumped 10% to  ₹367 on Tuesday, supported by trading volume more than 51 times the weekly average. The stock has gained 126% this year. In Q2 FY27, revenue rose 19.7% year on year to  ₹60.37 crore,",
    "tags": []
   },
   {
-   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T13:08:19.000Z",
-   "img": null,
-   "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+   "title": "India-US trade deal: 30 stocks in focus as 15 sectors eye export gains from lower tariffs;who benefits? Experts weigh in",
+   "link": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-30-stocks-in-focus-as-15-sectors-eye-export-gains-from-lower-tariffs-who-benefits-experts-weigh-in-11797325598132.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T11:08:50.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/IndiaUS_Trade_Deal30_Stocks_in_Focus_1797332685085_g87i_1797332714227_Sxz2_ec1daaa2-f492-4bac-80ed-7aa7cf016630_v3rn.png",
+   "summary": "India-US announced an interim trade agreement proposing a 17% tariff on eligible Indian goods and exemptions from additional tariffs on more than 1,850 product categories. The terms could boost exporters across textiles,",
    "tags": []
   },
   {
-   "title": "Woman wins a shop rent-free for a year",
-   "link": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+   "title": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T10:57:03.000Z",
+   "img": null,
+   "summary": "Trade uncertainty eased and foreign investors bought equities, lifting the rupee 0.2% to 91.99 per dollar Tuesday. India and the United States finalized a pact targeting $500 billion in trade by 2030. Expected Europe and",
+   "tags": []
+  },
+  {
+   "title": "Tata Steel, SAIL, Jindal Steel, JSW Steel: Kotak's top stocks to buy from metal sector for 30% returns with target price",
+   "link": "https://www.livemint.com/market/stock-market-news/tata-steel-sail-jindal-steel-jsw-steel-kotaks-top-stocks-to-buy-from-metal-sector-for-30-returns-with-target-price-11797330340219.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T10:39:45.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/top_metal_stocks_to_buy_1797330744558_0HnV_1797330754084_KHbf_591c7b6e-bba5-47f0-9e31-aa383eb4d219_wQC5.jpg",
+   "summary": "Top stocks to buy: Kotak Institutional Equities has upgraded Tata Steel to Buy rating from Add for a target price to  ₹200. The brokerage has also recommended a Buy rating on SAIL, Jindal Steel, and JSW Steel.",
+   "tags": [
+    "TATASTEEL"
+   ]
+  },
+  {
+   "title": "Read the email threatening to end the Lakers' TV deal",
+   "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T10:29:23.000Z",
+   "img": null,
+   "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+   "tags": []
+  },
+  {
+   "title": "Gala Precision Engineering shares pop 16% in biggest 1-day rise in 10 months; what's behind the sudden surge?",
+   "link": "https://www.livemint.com/market/stock-market-news/gala-precision-engineering-shares-pop-16-in-biggest-1-day-rise-in-10-months-whats-behind-the-sudden-surge-11797329363168.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T10:26:30.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Multibagger_1797329930561_IulX_1797329936981_DHya_344d5973-a81c-4e13-acf6-d8e832f19b90_CaQH.png",
+   "summary": "Gala Precision Engineering shares rose 16% to an 18-month high of  ₹1,390, supported by trading volumes nearly 125 times the weekly average.",
+   "tags": []
+  },
+  {
+   "title": "75% returns in 2026! Ramkrishna Forgings shares hit 52-week high with 7% intraday jump | Will rally continue? Explained",
+   "link": "https://www.livemint.com/market/stock-market-news/75-returns-in-2026-ramkrishna-forgings-shares-hit-52-week-high-with-7-intraday-jump-will-rally-continue-explained-11797325721953.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T09:56:04.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Ramkrishna_Forgings_share_price_Stocks_to_buy_1797326593417_Qn8X_1797326593550_x0HR_d073cf7d-4cb6-40dc-b529-8306e3808eb3_y985.png",
+   "summary": "Ramkrishna Forgings share price today opened with an upside gap at  ₹857.80 per share and touched an intraday high of  ₹914.50 per share, which turned out a new 52-week high of the stock",
+   "tags": []
+  },
+  {
+   "title": "Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook",
+   "link": "https://www.livemint.com/market/stock-market-news/why-is-rico-auto-industries-share-price-rising-today-auto-ancillary-stock-zooms-12-check-technical-targets-outlook-11797326599937.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T09:52:51.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/rico_1797328307703_ScMG_1797328307823_0qMZ_727f01bc-05a1-4438-8533-7ad54331a59e_FzL4.png",
+   "summary": "Rico Auto Industries shares rose nearly 12% on Tuesday amid strength in auto ancillary stocks, optimism over new orders, FY27 revenue targets and potential tariff relief from an India-US trade deal.",
+   "tags": []
+  },
+  {
+   "title": "Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?",
+   "link": "https://www.livemint.com/market/stock-market-news/godrej-properties-share-price-icici-securities-raises-target-sees-36-upside-despite-14-rally-buy-sell-or-hold-11797321741644.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T09:15:10.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Godrej_Properties_1797326026473_cSAf_1797326026576_4D5i_7a34dff6-99e2-492b-96de-df7f03adf36c_Kmlk.png",
+   "summary": "Godrej Properties reported first-half FY27 gross sales bookings of  ₹167 billion, up 7% year on year. ICICI Securities expects a strong launch pipeline and improved cash flows to support growth, retaining its Buy rating.",
+   "tags": []
+  },
+  {
+   "title": "Svatantra Microfin IPO: rapid growth, low bad loans and a credit-cycle risk",
+   "link": "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-rapid-growth-low-bad-loans-credit-cycle-risk-11797312835792.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T09:15:04.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/AN_1797325705441_XgPL_1797325705651_frwC_c6bda864-65ae-4cec-9017-bb71e6a84af0_keIR.jpg",
+   "summary": "Ananya Birla-backed Svatantra Microfin has expanded rapidly despite a two-year industry downturn, but investors must weigh its growth and relatively low bad loans against the risks of unsecured lending.",
+   "tags": []
+  },
+  {
+   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T09:10:31.000Z",
+   "img": null,
+   "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+   "tags": []
+  },
+  {
+   "title": "Guaranteed 12% fixed return: Explore this bond with A credit rating; check maturity date, interest payout",
+   "link": "https://www.livemint.com/market/stock-market-news/guaranteed-12-fixed-return-explore-this-bond-with-a-credit-rating-check-maturity-date-interest-payout-11797324934507.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T09:09:26.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/bond_Guaranteed_Fixed_Return_1797325433000_P0eI_1797325439203_MS5b_c80ad65c-98ef-4968-8557-6c364d0e8065_b0wv.png",
+   "summary": "Yeemak bond comes with an annual fixed interest rate of 12 per cent and an ‘A’ credit rating. The bond pays interest to the investors four times in a year.",
+   "tags": []
+  },
+  {
+   "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-15T08:59:37.000Z",
+   "img": null,
+   "summary": "Pernod Ricard India is preparing to confidentially file draft IPO papers this month for a potential $1 billion listing, entirely through an offer for sale by its French parent.",
+   "tags": []
+  },
+  {
+   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-15T08:58:13.000Z",
+   "img": null,
+   "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+   "tags": []
+  },
+  {
+   "title": "Silver price forecast: White metal tanks 42% in 2026 YTD, worst annual fall since 1981; can silver rate recover in 2027?",
+   "link": "https://www.livemint.com/market/commodities/silver-price-forecast-white-metal-tanks-42-in-2026-ytd-worst-annual-fall-since-1981-can-silver-rate-recover-in-2027-11797322082214.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T08:53:42.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Silver_Market_Plunge_and_Recovery_1797324678009_MXuF_1797324685841_1dkt_0349a369-675a-403a-b023-dc0c216ac742_rBaW.png",
+   "summary": "Silver has plunged about 65% from its January 2026 record, with prices near $42.58 an ounce and domestic futures down 64.67% from their peak. Higher-rate expectations, a stronger dollar, market turmoil and ETF outflows h",
+   "tags": []
+  },
+  {
+   "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+   "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
    "src": "BBC News",
    "region": "World",
-   "time": "2026-12-14T12:59:11.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f8/live/2a758a80-f7ba-11f1-a11e-7d1d67700488.jpg",
-   "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. But in towns and citie",
+   "time": "2026-12-15T08:44:20.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+   "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
    "tags": []
   },
   {
-   "title": "Jio Credit bond: Get 8.15% fixed income annually on  ₹1.04 lakh investment; check maturity date, credit rating",
-   "link": "https://www.livemint.com/market/stock-market-news/jio-credit-bond-get-8-15-fixed-income-annually-on-rs-1-04-lakh-investment-check-maturity-date-credit-rating-11797252449731.html",
+   "title": "15% rally in one month! Penny stock Kellton Tech Solutions jumps despite choppy trends on Dalal Street; do you own?",
+   "link": "https://www.livemint.com/market/stock-market-news/15-rally-in-one-month-penny-stock-kellton-tech-solutions-jumps-despite-choppy-trends-on-dalal-street-do-you-own-11797319368903.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T12:58:05.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/jio_credit_bond_1797252868986_2O0e_1797252877687_f416_ca6d18d6-7c29-4fc0-9707-133237bca791_fW3n.jpg",
-   "summary": "Jio Credit bond: Jio Credit bons issue is listed on BSE and NSE. It carries an interest of 8.15 per cent, payable every year. Jio Credit bons rating is AAA.",
+   "time": "2026-12-15T08:42:23.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Kellton_Tech_Penny_Stock_Surge_1797323709368_cEyM_1797323743732_s9vV_5d9870cc-b874-43d3-a106-c4fef7f8cbd0_Q2X3.png",
+   "summary": "Kellton Tech Solutions shares rose 6% despite choppy trading on Dalal Street, with the Sensex slipping 0.24% to 84,400 and the Nifty 50 trading nearly flat at 25,930. The stock gained after the company announced the succ",
    "tags": []
   },
   {
-   "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T12:55:07.000Z",
-   "img": null,
-   "summary": "SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be weighed against expens",
-   "tags": []
-  },
-  {
-   "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T12:53:15.000Z",
-   "img": null,
-   "summary": "Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after finalizing its framework. The ",
-   "tags": []
-  },
-  {
-   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-   "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-14T12:53:07.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
-   "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-   "tags": []
-  },
-  {
-   "title": "India bonds gain as inflation print undershoots forecasts",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-gain-as-inflation-print-undershoots-forecasts/articleshow/136728933.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T12:51:19.000Z",
-   "img": null,
-   "summary": "Indian bonds rallied Monday after November inflation came in below forecasts, easing pressure for aggressive rate hikes. Traders expect the Reserve Bank to tighten by 25 basis points, not 50, over upcoming meetings. The ",
-   "tags": []
-  },
-  {
-   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-14T12:31:22.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
-   "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-   "tags": []
-  },
-  {
-   "title": "India-Canada $50 Billion Trade Deal: Which Stocks Stand to Gain the Most?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/india-canada-50-billion-trade-deal-which-stocks-stand-to-gain-the-most/videoshow/136728288.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T12:25:01.000Z",
-   "img": null,
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "SEBI not keen on extending Indian stock market trading hours like Nasdaq; cash liquidity remains priority: Report",
-   "link": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html",
+   "title": "Shalimar Paints shares: Anand Rathi, Centrum, Lakshmishree see over 20% gains | Target price, stop-loss",
+   "link": "https://www.livemint.com/market/stock-market-news/shalimar-paints-shares-anand-rathi-centrum-lakshmishree-see-over-20-gains-target-price-stoploss-11797321588525.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T12:24:10.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/SEBI_Market_1797248505919_LLPj_1797248511096_g2gR_d02ff7d5-c78d-4ca4-9c88-677a157494b6_uB2s.png",
-   "summary": "SEBI is not planning to extend stock market trading hours, prioritising better liquidity in the domestic cash market. The regulator is also reviewing margin trading rules and the securities lending and borrowing framewor",
-   "tags": []
-  },
-  {
-   "title": "PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T12:08:13.000Z",
-   "img": null,
-   "summary": "Thirteen BSE 500 stocks touched fresh 52-week lows on Monday despite the Sensex closing marginally lower. India Cements, Inox Wind, Kaynes Technology and PI Industries were among the biggest recent losers, declining shar",
-   "tags": []
-  },
-  {
-   "title": "Bharat Forge, Eternal among the latest stock holdings of Government of Singapore. Check the full list",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/bharat-forge-eternal-among-the-latest-stock-holdings-of-government-of-singapore-check-the-full-list/slideshow/136727675.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T12:01:26.000Z",
-   "img": null,
-   "summary": "The Government of Singapore holds stakes in 36 Indian stocks worth over Rs 1.48 lakh crore. Bharat Forge, Eternal and Info Edge are among its latest holdings.",
-   "tags": []
-  },
-  {
-   "title": "Carlsberg India seeks $2.6 billion valuation as parent offloads 15% stake",
-   "link": "https://www.livemint.com/market/ipo/carlsberg-seeks-2-6-billion-valuation-promoter-to-offload-15-stake-11797239809782.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T12:01:22.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/7681eff6-ecac-44c6-a1e9-47aaf3d9c5cf_1797249142277_Kpu9_1797249155772_izbe_031e6f95-2011-413d-bf18-ffe239766567_2Nom.jpg",
-   "summary": "The brewer is banking on rising consumption and premiumization to drive growth. The entire  ₹3,673 crore offer is an OFS to help its global parent reduce debt.",
-   "tags": []
-  },
-  {
-   "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-   "link": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T11:57:02.000Z",
-   "img": null,
-   "summary": "Rio Tinto plans to invest an extra $4 billion in copper projects as CEO Simon Trott sees opportunity in data center demand despite the AI sell-off.",
-   "tags": []
-  },
-  {
-   "title": "BSE, Navin Fluorine International shares: Top 2 stocks to buy on 15 Dec; check expected returns, stop loss, target price",
-   "link": "https://www.livemint.com/market/stock-market-news/bse-navin-fluorine-international-shares-top-2-stocks-to-buy-on-15-dec-check-expected-returns-stop-loss-target-price-11797246434216.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T11:55:21.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Chandan_Taparia_1788834234050_af1895d2-d413-4eaa-9_1797249147276_0Ogi_1797249147395_Evoh_fe0cd10d-fb86-4644-a15a-5d1251840b2b_WSNS.png",
-   "summary": "Sensex closed nearly flat and Nifty edged higher as investors booked profits in IT, PSU banking and FMCG shares ahead of inflation data. Late buying helped Sensex recover most of its intraday losses. Analyst Chandan Tapa",
-   "tags": []
-  },
-  {
-   "title": "Gold, silver price forecast: Will US inflation data trigger a recovery or deepen market losses this week?",
-   "link": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-will-us-inflation-data-trigger-a-recovery-or-deepen-market-losses-this-week-11797243275228.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T11:16:41.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/forecast_1797244969623_MtyK_1797244969747_CIRT_7d31c688-b791-45e5-9343-ed3419b8cbe2_tXHC.png",
-   "summary": "Gold and silver prices face pressure ahead of US PPI data as Fed rate hike expectations persist. Check key support and resistance levels.",
-   "tags": []
-  },
-  {
-   "title": "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T11:03:24.000Z",
-   "img": null,
-   "summary": "Gold's 2027 outlook hinges on interest rates, the US dollar, geopolitical risks and central bank buying. The World Gold Council outlines potential bull and bear scenarios.",
-   "tags": []
-  },
-  {
-   "title": "Penny stock under  ₹5 jumps over 7% despite weak trends on Dalal Street; has 1:10 stock split, 2:1 bonus shares history",
-   "link": "https://www.livemint.com/market/stock-market-news/penny-stock-under-rs-5-jumps-over-7-despite-weak-trends-on-dalal-street-has-1-10-stock-split-2-1-bonus-shares-history-11797242543692.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T10:54:44.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Nandan_Denim_Penny_Stock_Surge_1797245492330_A5Mf_1797245496381_QgOJ_2d4ff207-40e5-4f5e-a292-ebbd23d194ac_pNE3.png",
-   "summary": "Nandan Denim drew investor attention after an intraday rally of more than 7% against a subdued market, though it closed at  ₹2.40, down 0.41%. The stock has recently gained weekly but remains lower over one, 3 and 6 mont",
-   "tags": []
-  },
-  {
-   "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-   "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T10:45:51.000Z",
-   "img": null,
-   "summary": "Altana Wealth is betting against U.S. life insurers, with founder Lee Robinson warning that their private credit bets could force a fire sale in 2027.",
-   "tags": []
-  },
-  {
-   "title": "InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo flight cancellations",
-   "link": "https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T10:38:49.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/IndiGo_Outage_Sparks_Market_Plunge_1797244430466_C4ai_1797244437690_7HFn_27b82558-eb32-4518-aa80-b95803a73be8_4Yza.png",
-   "summary": "IndiGo’s parent, InterGlobe Aviation, closed down 1.4% after a Microsoft Azure outage led to hundreds of flight cancellations. The disruption reportedly affected more than 51,000 passengers, while the airline worked to r",
+   "time": "2026-12-15T08:27:44.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/shalimar_1797323012724_tTf3_1797323012886_ccRu_52758c2a-5441-40fe-898a-fb1c234705fa_Ra4h.png",
+   "summary": "Shalimar Paints shares rose as much as 3% on Tuesday, December 15. The stock opened at  ₹144.40, compared with its previous close of  ₹139.12 on the NSE. It touched an intraday high of  ₹144.40 and a low of  ₹141.35.",
    "tags": [
-    "MSFT"
+    "TGT"
    ]
   },
   {
-   "title": "Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List",
-   "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html",
+   "title": "SJVN share price zooms 12% on heavy volumes, clocks biggest single-day rally in months; time to buy or book profit?",
+   "link": "https://www.livemint.com/market/stock-market-news/sjvn-share-price-zooms-12-percent-on-heavy-volumes-clocks-biggest-single-day-rally-in-months-time-to-buy-or-book-profit-11797322512182.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T10:37:46.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/best_stocks_to_buy_2027_1797244557876_gMXD_1797244564536_1V8g_598229ad-0ca3-4d88-a2e5-d94d6354673d_r1Vo.jpg",
-   "summary": "Best stocks to buy for 2027: ICICI Securities has recommended 9 stocks to buy for the next 1 year: SBI, ITC Hotels,  HCL Tech, Siemens Energy, Garden Reach Shipbuilders, Alivus Life Sciences, Engineers India, CEAT, and S",
+   "time": "2026-12-15T08:26:21.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/sjvn_share_price_1797322843278_bQi5_1797322851162_Vqv8_43da7284-b5e1-4682-8ed9-e54e57db9a0b_bhsu.png",
+   "summary": "SJVN share price surged over 12 per cent on Tuesday amid heavy volumes, emerging as the top gainer on the BSE Power and Energy index. Here's what analysts recommend for investors",
+   "tags": []
+  },
+  {
+   "title": "Swiggy share price jumps 22% in 5 sessions; will this rally continue? Expert view, target price, stop-loss",
+   "link": "https://www.livemint.com/market/stock-market-news/swiggy-share-price-jumps-22-in-5-sessions-will-this-rally-continue-expert-view-target-price-stoploss-11797319859373.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T08:14:42.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Swiggy_share_price_target_Stocks_to_buy_today_1797320115515_xS62_1797320115679_yLIc_35d9ab60-7062-4658-8107-da1c960cad47_fmRp.png",
+   "summary": "Swiggy share price has risen over 7% on Tuesday despite choppy trade sentiments on Dalal Street",
+   "tags": []
+  },
+  {
+   "title": "Bonus shares alert! Multibagger Jewellery stock surges 225% in 2026 YTD, record date Dec 16; bonus issue deadline today",
+   "link": "https://www.livemint.com/market/stock-market-news/bonus-shares-alert-multibagger-jewellery-stock-surges-225-in-2026-ytd-record-date-dec-16-bonus-issue-deadline-today-11797319088998.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T08:06:07.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Golden_Jewelry_and_Rising_Markets_1797321889963_0VZz_1797321894182_PdHi_582f217e-e0e5-4774-9268-4d086042f838_YA66.png",
+   "summary": "Utssav CZ Gold Jewels set December 16 as the record date for its 1:1 bonus issue. Investors needed to buy shares by December 15 to qualify under the T+1 settlement cycle. The issue will double the company’s share count.",
+   "tags": []
+  },
+  {
+   "title": "TVS Motor shares rise 3% on  ₹500 crore investment in Times Cricket LLP; know IPL team RCB connection | Deal details",
+   "link": "https://www.livemint.com/market/stock-market-news/tvs-motor-shares-rise-3-on-rs-500-crore-investment-in-times-cricket-llp-know-ipl-team-rcb-connection-deal-details-11797321334001.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T08:00:34.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/TVS_RCB_connection_1797321465308_sqTf_1797321471488_llXT_d9caafe9-8d5d-4f0d-be09-d39807f17d90_HuK6.jpg",
+   "summary": "Times Cricket LLP was incorporated on April 2026 as an acquisition vehicle for sports franchise ownership. It is a part of the consortium that proposes to acquire Royal Challengers Sports Private Limited, which will own ",
+   "tags": []
+  },
+  {
+   "title": "137% up in 3 years! Multibagger jewellery stock jumps 8% despite Sensex, Nifty 50 fall | Here's why, target, stop-loss",
+   "link": "https://www.livemint.com/market/stock-market-news/137-up-in-3-years-multibagger-jewellery-stock-jumps-8-despite-sensex-nifty-50-fall-heres-why-target-stoploss-11797317169708.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T07:53:12.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/goldiam_1797321134138_DzFd_1797321134252_m5lx_83447896-28a5-4cad-8b11-07bf2b0b7794_Iaio.png",
+   "summary": "The jewellery stock opened at  ₹298.50 apiece on NSE today, as compared to previous close of  ₹280.45 on Monday and touched an intraday high of  ₹315.90.",
+   "tags": []
+  },
+  {
+   "title": "Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB | Target, SL",
+   "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-15T07:51:31.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Bullish_Market_Outlook_with_Financial_Icons_179732_1797320895184_vBVX_1797320895343_wmZT_ea73f305-9161-4842-9891-b8dc5674c03f_A9nE.png",
+   "summary": "Nifty 50 fell 1% amid global tensions, high bond yields and foreign outflows, but technical analyst Pabitro Mukherjee remains positive, citing improving momentum and the prospect of a fresh record high. His short-term pi",
    "tags": [
-    "ITC"
+    "TGT",
+    "INFY",
+    "TATASTEEL"
    ]
   },
   {
-   "title": "India rupee hits two-week high as inflows blunt upbeat dollar",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-hits-two-week-high-as-inflows-blunt-upbeat-dollar/articleshow/136724407.cms",
+   "title": "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms",
    "src": "Economic Times",
    "region": "India",
-   "time": "2026-12-14T10:27:27.000Z",
+   "time": "2026-12-15T07:48:18.000Z",
    "img": null,
-   "summary": "The rupee rose 0.26% to close at 92.18 per dollar Monday, after reaching a two-week high. Stock inflows and dollar sales supported it, while a stronger US dollar pressured peers. Oil below $90 a barrel lifted sentiment a",
+   "summary": "Motilal Oswal's wealth creation study identifies 10 smallcap stocks that emerged as the fastest wealth creators over five years, delivering annualised returns of up to 99%.",
    "tags": []
   },
   {
-   "title": "BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead",
-   "link": "https://www.livemint.com/market/commodities/bpcl-hpcl-ongc-to-asian-paints-crude-oil-price-below-90-impact-on-indian-stocks-sectors-outlook-what-lies-ahead-11797241013183.html",
+   "title": "MCX stock: Massive 80% rally in 2026; JM Financial initiates buy coverage - check target price, rationale behind rating",
+   "link": "https://www.livemint.com/market/stock-market-news/mcx-stock-massive-80-rally-in-2026-jm-financial-initiates-buy-coverage-check-target-price-rationale-behind-rating-11797319199898.html",
    "src": "Mint",
    "region": "India",
-   "time": "2026-12-14T09:57:32.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Crude_Oil_DropBPCL_to_Asian_Paints_1797242019888_MJsg_1797242025510_ca3m_e21ddf2b-7fdd-4564-a109-c71a5165809e_kjXF.png",
-   "summary": "Crude prices rebounded after hitting their lowest levels since August, as fresh Middle East attacks revived supply concerns. Brent remained below $90 a barrel, a level that could offer relief to Indian oil marketing comp",
-   "tags": []
-  },
-  {
-   "title": "Data Patterns has growth levers beyond AMCA, but execution is key",
-   "link": "https://www.livemint.com/market/mark-to-market/data-patterns-has-growth-levers-beyond-amca-but-execution-is-key-11797237139477.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T09:56:46.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/pexels_1797242118341_MCJs_1797242118559_ocIN_f00f535c-d22f-44df-894b-273a7fe2261d_hkO8.jpeg",
-   "summary": "Beyond the potential Advanced Medium Combat Aircraft opportunity, radar deliveries, BrahMos seekers and Tejas avionics offer growth avenues for Data Patterns. But after a weak first half and a sharp stock rally, converti",
-   "tags": []
-  },
-  {
-   "title": "108% YTD returns! Speciality retail stock under  ₹50 jumps 20% despite Sensex, Nifty sell-off; hits 52-week high",
-   "link": "https://www.livemint.com/market/stock-market-news/108-ytd-returns-speciality-retail-stock-under-rs-50-jumps-20-despite-sensex-nifty-sell-off-hits-52-week-high-11797239084032.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T09:45:17.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Small-cap_Retail_Stock_under_Rs_50_Stock_market_1797239323388_AoLe_1797239323529_yhOX_727805ef-9314-46c5-8058-c579ac8bf9a3_HmsC.png",
-   "summary": "Speciality retail stock under  ₹50 has risen from  ₹23.68 to  ₹46.50 per share in 2026, logging around 108% YTD rally",
-   "tags": []
-  },
-  {
-   "title": "26% up in 2026! Small-cap multibagger textile stock hits 52-week high on India-Canada trade deal | Check share returns",
-   "link": "https://www.livemint.com/market/stock-market-news/smallcap-multibagger-textile-stock-gokaldas-exports-hits-52-week-high-on-india-canada-trade-deal-check-share-returns-11797239748242.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T09:37:28.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/gokaldas_expo_1797240956015_IwaC_1797240956256_H70d_a410b297-aa0b-40d3-862c-f2b61ae8b296_Ihl7.png",
-   "summary": "Small-cap multibagger stock: Gokaldas Exports shares surged nearly 9% in intraday trade on Monday, December 14, to hit a fresh 52-week high.",
-   "tags": []
-  },
-  {
-   "title": "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here",
-   "link": "https://www.livemint.com/market/stock-market-news/msci-rebalancing-nse-sail-to-enter-msci-india-index-3-stocks-eye-upgrade-icici-life-waaree-may-exit-details-here-11797236775563.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T09:19:55.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/MSCI_India_Index_Rebalancing_1797239755311_sRSM_1797239759683_CJoC_66a88134-906a-4db4-897e-2f9450b193bc_NYuM.png",
-   "summary": "NSE and SAIL are high-probability candidates for MSCI India Standard Index inclusion in February 2027, while Glenmark Pharmaceuticals, Ather Energy and UNO Minda could be upgraded from the Small Cap Index. JM Financial e",
-   "tags": [
-    "MSCI"
-   ]
-  },
-  {
-   "title": "Angel One shares climb 5% on reports of scrapping of LTCG tax in Budget 2027 | Should you buy, sell or hold?",
-   "link": "https://www.livemint.com/market/stock-market-news/angel-one-shares-climb-5-on-reports-of-scrapping-of-ltcg-tax-in-budget-2027-should-you-buy-sell-or-hold-11797236838446.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T09:00:49.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/angel_one_stock_1797238715603_3Bg9_1797238715719_ePPp_bd5cedc2-c215-41c7-a482-2147919ba1f2_1X7q.png",
-   "summary": "Angel One stock opened at  ₹390, against its previous close of  ₹387.70, and touched an intraday high of  ₹410.85 on the NSE.",
-   "tags": []
-  },
-  {
-   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-14T08:57:27.000Z",
-   "img": null,
-   "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
-   "tags": [
-    "MSFT"
-   ]
-  },
-  {
-   "title": "Gold rate today: US Fed rate hike buzz fuels fresh sell-off in India; Is it the right time to buy or invest in gold?",
-   "link": "https://www.livemint.com/market/commodities/gold-rate-today-us-fed-rate-hike-buzz-fuels-fresh-sell-off-in-india-is-it-the-right-time-to-buy-or-invest-in-gold-11797232403069.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T08:50:33.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Gold_Rate_Today_India_Glold_Price_Today_US_Fed_rat_1797234639668_BFxi_1797234639789_zI8u_0210eaa0-4282-4944-995e-1aed51d146c2_57XA.png",
-   "summary": "Gold rate today in India on MCX opened with a downside gap at  ₹1,27,000 per 10 gm and touched an intraday low of  ₹1,26,556 per 10 gm, logging around  ₹1,100 dip per 10 gm on Monday",
-   "tags": []
-  },
-  {
-   "title": "Penny stock under Re 1: Reverse stock split after sub-division, check record date and other details; do you own?",
-   "link": "https://www.livemint.com/market/stock-market-news/penny-stock-under-re-1-reverse-stock-split-after-sub-division-check-record-date-and-other-details-do-you-own-11797237474665.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T08:45:00.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/penny_stock_reverse_stock_split_1797237769293_WmpH_1797237769418_HrA6_01425d30-7b42-44b7-b10e-6dc92d11cd2c_iq2T.jpg",
-   "summary": "Penny stock under 1: Mittal Life Style has announced the consolidation of shares. The company has set December 15 as the record date for reverse stock split.",
-   "tags": []
-  },
-  {
-   "title": "Rupee steady; Goldman sees appeal as hedge against global growth worries",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T08:27:31.000Z",
-   "img": null,
-   "summary": "The rupee traded at 92.39 per dollar on Monday, with support from stock inflows and corporate demand. Foreign investors returned to Indian equities amid concerns over global technology trades and AI expectations. Goldman",
-   "tags": []
-  },
-  {
-   "title": "India bonds tread water as market awaits CPI data",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-as-market-awaits-cpi-data/articleshow/136720944.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T08:26:46.000Z",
-   "img": null,
-   "summary": "Indian bond yields were little changed on Monday as traders awaited November inflation figures for clues about the Reserve Bank of India’s next policy move. A poll put inflation at 6.30%, up from October’s 6.09%, reinfor",
-   "tags": []
-  },
-  {
-   "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-14T08:22:40.000Z",
-   "img": null,
-   "summary": "SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own inve",
-   "tags": []
-  },
-  {
-   "title": "Share buyback news boosts Patanjali Foods stock with 6% rally - Check board meeting date in December | Buyback details",
-   "link": "https://www.livemint.com/market/stock-market-news/share-buyback-news-boosts-patanjali-foods-stock-with-6-rally-check-board-meeting-date-in-december-buyback-details-11797235193605.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-14T08:21:23.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/pANT_1797236349225_Aidh_1797236349403_ahbZ_76fe0678-0906-41cd-8acb-8596e6a0d64b_w4fJ.png",
-   "summary": "Patanjali Foods stock opened at  ₹349 apiece on the BSE, compared with its previous close of  ₹334.80, and climbed to an intraday high of  ₹351.35 on December 14.",
+   "time": "2026-12-15T07:33:58.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/MCX_share_price_target_1797319914059_nJFS_1797319994382_Mtvz_7a7ecf41-03e4-4445-9744-a11111b12aa4_jJGA.jpg",
+   "summary": "MCX share price target: Brokerage firm JM Financial has initiated coverage on Multi Commodity Exchange (MCX) with a buy rating. it has set MCX stock target at  ₹5,150.",
    "tags": []
   }
  ]
