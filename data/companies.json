@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T14:23:12.392Z",
+ "generated": "2026-12-16T08:55:17.110Z",
  "companies": [
   {
    "id": "AAPL",
@@ -8036,7 +8036,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "BofA Finance LLC Form 10-K (SEC EDGAR)",
+   "source": "BANK OF AMERICA CORP /DE/ Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/",
    "filed": "2026-02-25",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Financials.",
@@ -12020,7 +12020,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "CVR ENERGY INC Form 10-K (SEC EDGAR)",
+   "source": "CVR ENERGY, INC Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000014/",
    "filed": "2026-02-18",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Energy.",
