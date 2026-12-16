@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:55:17.110Z",
+ "generated": "2026-12-16T21:28:21.964Z",
  "companies": [
   {
    "id": "AAPL",
@@ -17396,7 +17396,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-10-25, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "HORMEL FOODS CORPORATION Form 10-K (SEC EDGAR)",
+   "source": "Hormel Foods Corporation Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/",
    "filed": "2026-12-03",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerIncludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Consumer Staples.",
@@ -21930,20 +21930,20 @@
    "exchange": "Nasdaq",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
    "source": "NORDSON CORPORATION Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72331/000007233125000144/",
-   "filed": "2025-12-17",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000087/",
+   "filed": "2026-12-16",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
    "totalOnly": true,
    "symbol": "NDSN",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 2792,
-     "prev": 2690,
-     "growth": 3.8
+     "cur": 3076,
+     "prev": 2792,
+     "growth": 10.2
     }
    ]
   },
@@ -28890,20 +28890,20 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
    "source": "THE TORO COMPANY Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/737758/000073775825000115/",
-   "filed": "2025-12-17",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000069/",
+   "filed": "2026-12-16",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
    "totalOnly": true,
    "symbol": "TTC",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 4510,
-     "prev": 4584,
-     "growth": -1.6
+     "cur": 4850,
+     "prev": 4510,
+     "growth": 7.5
     }
    ]
   },
@@ -30428,7 +30428,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-10-02, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "Vestis Corporation Form 10-K (SEC EDGAR)",
+   "source": "VESTIS CORP Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076330/",
    "filed": "2026-12-01",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
