@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:40:46.477Z",
+ "generated": "2026-12-17T22:28:06.696Z",
  "companies": [
   {
    "id": "AAPL",
@@ -640,48 +640,48 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-11-02, revenue by product / service line",
+   "period": "Fiscal year ended 2026-11-01, revenue by product / service line",
    "periodType": "year",
    "source": "DEERE & CO Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
-   "filed": "2025-12-18",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm",
+   "filed": "2026-12-17",
    "note": "Pulled automatically from the 10-K inline XBRL tags on SEC EDGAR. Segment lines are the ones the company tags itself; sub-lines that would double count were left out.",
    "segments": [
     {
      "name": "Production & precision ag",
-     "cur": 16960,
-     "prev": 20574,
-     "growth": -17.6
+     "cur": 15349,
+     "prev": 16960,
+     "growth": -9.5
     },
     {
      "name": "Small ag & turf",
-     "cur": 7215,
-     "prev": 7693,
-     "growth": -6.2
+     "cur": 8350,
+     "prev": 7215,
+     "growth": 15.7
     },
     {
      "name": "Construction & forestry",
-     "cur": 4570,
-     "prev": 5523,
-     "growth": -17.3
+     "cur": 5863,
+     "prev": 4570,
+     "growth": 28.3
     },
     {
      "name": "Roadbuilding",
-     "cur": 3552,
-     "prev": 3641,
-     "growth": -2.4
+     "cur": 4244,
+     "prev": 3552,
+     "growth": 19.5
     },
     {
      "name": "Turf",
-     "cur": 2731,
-     "prev": 3023,
-     "growth": -9.7
+     "cur": 3077,
+     "prev": 2731,
+     "growth": 12.7
     },
     {
      "name": "Financial services",
-     "cur": 5748,
-     "prev": 5759,
-     "growth": -0.2
+     "cur": 5378,
+     "prev": 5748,
+     "growth": -6.4
     }
    ]
   },
@@ -5514,20 +5514,20 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "ABM INDUSTRIES INCORPORATED Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/771497/000077149725000031/",
-   "filed": "2025-12-19",
+   "source": "ABM INDUSTRIES INC Form 10-K (SEC EDGAR)",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/771497/000077149726000016/",
+   "filed": "2026-12-17",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
    "totalOnly": true,
    "symbol": "ABM",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 8746,
-     "prev": 8359,
-     "growth": 4.6
+     "cur": 9279,
+     "prev": 8746,
+     "growth": 6.1
     }
    ]
   },
@@ -8252,7 +8252,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-09-30, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "BECTON DICKINSON & CO Form 10-K (SEC EDGAR)",
+   "source": "Becton, Dickinson and Company Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000039/",
    "filed": "2026-11-24",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Health Care.",
@@ -11871,7 +11871,7 @@
    "id": "CTGG",
    "name": "Qwest Corporation 6.500% Senior Notes due 2051",
    "market": "US",
-   "exchange": "NYSE",
+   "exchange": "Nasdaq",
    "currency": "USD",
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
@@ -16962,20 +16962,20 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
    "source": "HEICO CORPORATION Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/",
-   "filed": "2025-12-22",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000025/",
+   "filed": "2026-12-17",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
    "totalOnly": true,
    "symbol": "HEI",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 4485,
-     "prev": 3858,
-     "growth": 16.3
+     "cur": 5426,
+     "prev": 4485,
+     "growth": 21
     }
    ]
   },
@@ -18858,20 +18858,20 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
    "source": "KEYSIGHT TECHNOLOGIES, INC. Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601046/000160104625000127/",
-   "filed": "2025-12-17",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000049/",
+   "filed": "2026-12-17",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
    "totalOnly": true,
    "symbol": "KEYS",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 5375,
-     "prev": 4979,
-     "growth": 8
+     "cur": 7157,
+     "prev": 5375,
+     "growth": 33.2
     }
    ]
   },
@@ -20924,7 +20924,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-11-30, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "McCORMICK & COMPANY, INCORPORATED Form 10-K (SEC EDGAR)",
+   "source": "MCCORMICK & CO INC Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000037/",
    "filed": "2026-01-22",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Consumer Staples.",
@@ -23468,7 +23468,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-07-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "PALO ALTO NETWORKS, INC Form 10-K (SEC EDGAR)",
+   "source": "Palo Alto Networks Inc Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/",
    "filed": "2026-09-10",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
@@ -24668,7 +24668,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-08-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "PriceSmart, Inc. Form 10-K (SEC EDGAR)",
+   "source": "PRICESMART, INC. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1041803/000104180326000039/",
    "filed": "2026-10-26",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Consumer Staples.",
@@ -27042,20 +27042,20 @@
    "exchange": "Nasdaq",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
    "source": "SYNOPSYS INC Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/",
-   "filed": "2025-12-22",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/",
+   "filed": "2026-12-17",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
    "totalOnly": true,
    "symbol": "SNPS",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 7054,
-     "prev": 6127,
-     "growth": 15.1
+     "cur": 9774,
+     "prev": 7054,
+     "growth": 38.6
     }
    ]
   },
@@ -29324,7 +29324,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-09-30, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "UGI CORP Form 10-K (SEC EDGAR)",
+   "source": "UGI Corporation Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/884614/000088461426000070/",
    "filed": "2026-11-19",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Utilities.",
