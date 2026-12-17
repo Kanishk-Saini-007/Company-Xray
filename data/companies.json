@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T06:20:09.713Z",
+ "generated": "2026-12-17T13:40:46.477Z",
  "companies": [
   {
    "id": "AAPL",
@@ -29540,7 +29540,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-08-01, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "UNITED NATURAL FOODS, INC. Form 10-K (SEC EDGAR)",
+   "source": "United Natural Foods, Inc. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000025/",
    "filed": "2026-09-14",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Consumer Staples.",
