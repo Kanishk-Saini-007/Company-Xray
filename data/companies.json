@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:28:21.964Z",
+ "generated": "2026-12-17T06:20:09.713Z",
  "companies": [
   {
    "id": "AAPL",
@@ -7746,20 +7746,20 @@
    "exchange": "Nasdaq",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-11-02, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-11-01, total revenue only (no product or segment split)",
    "periodType": "year",
    "source": "Broadcom Inc. Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/",
-   "filed": "2025-12-18",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/",
+   "filed": "2026-12-16",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
    "totalOnly": true,
    "symbol": "AVGO",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 63887,
-     "prev": 51574,
-     "growth": 23.9
+     "cur": 106531,
+     "prev": 63887,
+     "growth": 66.7
     }
    ]
   },
@@ -22412,7 +22412,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-07-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "NUTANIX, INC. Form 10-K (SEC EDGAR)",
+   "source": "Nutanix, Inc. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1618732/000119312526394793/",
    "filed": "2026-09-18",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
