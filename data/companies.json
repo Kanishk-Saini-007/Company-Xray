@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:13:17.383Z",
+ "generated": "2026-12-18T22:22:31.770Z",
  "companies": [
   {
    "id": "AAPL",
@@ -7556,7 +7556,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "ATHENE HOLDING LTD Form 10-K (SEC EDGAR)",
+   "source": "Athene Holding Ltd. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000013/",
    "filed": "2026-02-25",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Financials.",
@@ -8012,7 +8012,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-08-29, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "AutoZone, Inc. Form 10-K (SEC EDGAR)",
+   "source": "AUTOZONE INC Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/",
    "filed": "2026-10-26",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Consumer Discretionary.",
@@ -10580,7 +10580,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "COMCAST CORPORATION Form 10-K (SEC EDGAR)",
+   "source": "COMCAST CORP Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/",
    "filed": "2026-02-03",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Communication Services.",
@@ -17492,7 +17492,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "HERTZ GLOBAL HOLDINGS, INC. Form 10-K (SEC EDGAR)",
+   "source": "HERTZ GLOBAL HOLDINGS, INC Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1657853/000165785326000008/",
    "filed": "2026-02-26",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
@@ -18956,7 +18956,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "KKR & CO. INC. Form 10-K (SEC EDGAR)",
+   "source": "KKR & Co. Inc. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/",
    "filed": "2026-02-27",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Financials.",
@@ -28506,20 +28506,20 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "Toll Brothers, Inc. Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/794170/000079417025000112/",
-   "filed": "2025-12-19",
+   "source": "TOLL BROTHERS, INC. Form 10-K (SEC EDGAR)",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000130/",
+   "filed": "2026-12-18",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerIncludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Industrials.",
    "totalOnly": true,
    "symbol": "TOL",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 10967,
-     "prev": 10847,
-     "growth": 1.1
+     "cur": 10970,
+     "prev": 10967,
+     "growth": 0
     }
    ]
   },
@@ -30932,7 +30932,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-08-29, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "WINNEBAGO INDUSTRIES, INC. Form 10-K (SEC EDGAR)",
+   "source": "WINNEBAGO INDUSTRIES INC Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/107687/000162828026066701/",
    "filed": "2026-10-21",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Consumer Discretionary.",
