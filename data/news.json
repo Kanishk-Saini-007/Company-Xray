@@ -1,14 +1,124 @@
 {
- "generated": "2026-12-18T21:02:42.741Z",
+ "generated": "2026-12-19T00:16:46.148Z",
  "items": [
+  {
+   "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+   "link": "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-19T00:05:00.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+   "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+   "tags": []
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "src": "CNBC",
+   "region": "US",
+   "time": "2026-12-18T23:35:23.000Z",
+   "img": null,
+   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+   "tags": []
+  },
+  {
+   "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-18T23:14:06.000Z",
+   "img": null,
+   "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+   "tags": []
+  },
+  {
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-18T23:01:42.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
+   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+   "tags": []
+  },
+  {
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "src": "CNBC",
+   "region": "US",
+   "time": "2026-12-18T22:43:03.000Z",
+   "img": null,
+   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+   "tags": []
+  },
+  {
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-18T22:13:40.000Z",
+   "img": null,
+   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "tags": []
+  },
+  {
+   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-18T21:47:27.000Z",
+   "img": null,
+   "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+   "tags": []
+  },
+  {
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-18T21:38:05.000Z",
+   "img": null,
+   "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+   "tags": []
+  },
   {
    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-18T20:27:28.000Z",
+   "time": "2026-12-18T21:27:34.000Z",
    "img": null,
    "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "tags": []
+  },
+  {
+   "title": "Gas bills to rise by £237 a year from January",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-18T21:26:25.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/308c/live/c9609a80-fb21-11f1-bded-df1e127ae3b6.jpg",
+   "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+   "tags": []
+  },
+  {
+   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-18T21:26:06.000Z",
+   "img": null,
+   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+   "tags": []
+  },
+  {
+   "title": "US stocks rise for third day but Micron stalls chip rally",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-18T21:17:41.000Z",
+   "img": null,
+   "summary": "US stocks closed higher for a third consecutive session on Friday, with the Dow Jones, S&P 500 and Nasdaq extending their rally. Gains in consumer discretionary stocks lifted Wall Street, while Micron's demand concerns d",
    "tags": []
   },
   {
@@ -116,16 +226,6 @@
    "tags": []
   },
   {
-   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-18T19:01:45.000Z",
-   "img": null,
-   "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-   "tags": []
-  },
-  {
    "title": "Russia says trading curbs will limit impact of US banks share sales",
    "link": "https://www.livemint.com/market/russia-says-trading-curbs-will-limit-impact-of-us-banks-share-sales-11797619401327.html",
    "src": "Mint",
@@ -133,36 +233,6 @@
    "time": "2026-12-18T18:43:20.000Z",
    "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
    "summary": "RUSSIA-CENBANK/DEPOSITORY SCHEMES:Russia says trading curbs will limit impact of US banks' share sales",
-   "tags": []
-  },
-  {
-   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-18T18:38:32.000Z",
-   "img": null,
-   "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-   "tags": []
-  },
-  {
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-18T18:25:00.000Z",
-   "img": null,
-   "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-   "tags": []
-  },
-  {
-   "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-   "link": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-18T18:15:23.000Z",
-   "img": null,
-   "summary": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
    "tags": []
   },
   {
@@ -205,16 +275,6 @@
    "time": "2026-12-18T17:11:02.000Z",
    "img": null,
    "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "tags": []
-  },
-  {
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "src": "CNBC",
-   "region": "US",
-   "time": "2026-12-18T17:09:50.000Z",
-   "img": null,
-   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
    "tags": []
   },
   {
@@ -457,16 +517,6 @@
    ]
   },
   {
-   "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-18T13:24:32.000Z",
-   "img": null,
-   "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-   "tags": []
-  },
-  {
    "title": "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
    "link": "https://www.livemint.com/market/stock-market-news/atomberg-vs-havells-vs-orient-electric-can-new-age-fan-maker-beat-legacy-players-on-d-street-after-stellar-ipo-listing-11797595499328.html",
    "src": "Mint",
@@ -497,7 +547,7 @@
    "tags": []
   },
   {
-   "title": "Dow Jones Live Updates: US stocks edge higher after Wall Street's blockbuster rally; S&P 500 eyes weekly gains",
+   "title": "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
    "src": "Economic Times",
    "region": "India",
@@ -768,56 +818,6 @@
    "time": "2026-12-18T07:57:52.000Z",
    "img": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/PSU_Bank_stocks_1797581925195_rnSr_1797581928878_nVlz_00149267-3fd6-4252-b1bb-c1b131e102f3_U5EA.png",
    "summary": "PSU bank stocks rallied after reports of a proposed FDI limit hike to 49 per cent. Which lenders stand to benefit the most, and should investors buy, sell or hold?",
-   "tags": []
-  },
-  {
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-18T07:48:21.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
-   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "tags": []
-  },
-  {
-   "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
-   "link": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-18T07:47:49.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/piramal_finance_bond_1797579286170_U4bR_1797579313079_C5eH_2970660d-fb21-48cb-85f2-1a649ef633e6_Udmh.jpg",
-   "summary": "Piramal Finance bond issue: Piramal Finance bond issue carries a fixed interest rate of 9.15%, payable annually. Piramal Finance comes with AA+ rating. It will mature in September 2031.",
-   "tags": []
-  },
-  {
-   "title": "BSE stock surges after hiking transaction fee on options",
-   "link": "https://www.livemint.com/market/bse-stock-surges-transaction-fee-hike-options-11797574982232.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-18T07:38:17.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/2-0-1309458163-bse--1--0_1679981984752_1797579403263_c2Yh_d78cbe4c-1ba9-41ff-b911-eeccd5599afa_7TiR.jpg",
-   "summary": "Asia's oldest bourse raises cost on index options for the third time since May 2024. Previous hikes bolstered realizations from options, according to analysts",
-   "tags": []
-  },
-  {
-   "title": "CreditAccess’ collection efficiency put to test as stress builds in Maharashtra",
-   "link": "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-18T07:35:01.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/2-0-521680039-RAM-9233-0_1680761333700_1797576506077_woV6_a91f69b2-6f94-4e76-87f9-c7e5f2614744_TW9g.jpg",
-   "summary": "CreditAccess’ stock has declined 4% since its cautious December quarter update and has also seen earnings downgrades",
-   "tags": []
-  },
-  {
-   "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-18T06:57:02.000Z",
-   "img": null,
-   "summary": "",
    "tags": []
   }
  ]
