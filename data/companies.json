@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:42:01.541Z",
+ "generated": "2026-12-20T05:29:34.756Z",
  "companies": [
   {
    "id": "AAPL",
@@ -11871,7 +11871,7 @@
    "id": "CTGG",
    "name": "Qwest Corporation 6.500% Senior Notes due 2051",
    "market": "US",
-   "exchange": "Nasdaq",
+   "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
