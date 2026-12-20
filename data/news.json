@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-20T19:55:29.796Z",
+ "generated": "2026-12-20T23:20:34.433Z",
  "items": [
+  {
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-20T22:39:30.000Z",
+   "img": null,
+   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "tags": []
+  },
+  {
+   "title": "Copper Retreats After Rally as Demand Concerns Persist",
+   "link": "https://www.livemint.com/market/copper-retreats-after-rally-as-demand-concerns-persist-11797801372500.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-20T21:16:11.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+   "summary": "Copper edged lower, weighed down by a stronger dollar, expectations of higher US interest rates and concerns over spending on artificial intelligence.",
+   "tags": []
+  },
+  {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-20T20:06:14.000Z",
+   "img": null,
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "tags": []
+  },
   {
    "title": "Anthropic to block Claude from being used to pretrain new AI models",
    "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
@@ -9,16 +39,6 @@
    "time": "2026-12-20T19:30:58.000Z",
    "img": null,
    "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-   "tags": []
-  },
-  {
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-20T19:06:43.000Z",
-   "img": null,
-   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "tags": []
   },
   {
@@ -626,16 +646,6 @@
    ]
   },
   {
-   "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
-   "link": "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-19T12:18:03.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/Gold_Rally_and_Crash_Lessons_1797682638098_rIPs_1797682649425_NThd_25d2232d-a7f0-42f2-8dbb-f9f04080757a_iX9s.png",
-   "summary": "Gold’s 2026 rally turned into a sharp reversal, leaving prices nearly 6% lower for the year after a roughly 30% fall from their January peak.",
-   "tags": []
-  },
-  {
    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
    "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
    "src": "CNBC Markets",
@@ -813,16 +823,6 @@
    "time": "2026-12-19T04:28:46.000Z",
    "img": null,
    "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "tags": []
-  },
-  {
-   "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-19T04:19:31.000Z",
-   "img": null,
-   "summary": "The yen rebounded from a four-month low after the Bank of Japan lifted its policy rate to 1.5%. Yet it stayed weaker against the dollar as traders compared prospects for further Japanese tightening with US rates. The dol",
    "tags": []
   }
  ]
