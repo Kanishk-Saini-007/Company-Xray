@@ -16,7 +16,7 @@ jobs:
       - run: node scripts/build_extra.mjs
       - name: Commit if data changed
         run: |
-          git config user.name "xray-bot"
-          git config user.email "xray-bot@users.noreply.github.com"
+          git config user.name "Kanishk Saini"
+          git config user.email "its.kanishk.saini@gmail.com"
           git add data/companies.json data/prices.json
           git diff --cached --quiet || (git commit -m "data: refresh filings and prices" && git push)
