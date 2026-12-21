@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T06:06:22.339Z",
+ "generated": "2026-12-21T16:01:10.960Z",
  "companies": [
   {
    "id": "AAPL",
@@ -5370,20 +5370,20 @@
    "exchange": "NYSE",
    "currency": "USD",
    "unit": "USD million",
-   "period": "Fiscal year ended 2025-10-31, total revenue only (no product or segment split)",
+   "period": "Fiscal year ended 2026-10-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "AGILENT TECHNOLOGIES, INC. Form 10-K (SEC EDGAR)",
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1090872/000109087225000087/",
-   "filed": "2025-12-22",
+   "source": "Agilent Technologies, Inc. Form 10-K (SEC EDGAR)",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000108/",
+   "filed": "2026-12-21",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"RevenueFromContractWithCustomerExcludingAssessedTax\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Health Care.",
    "totalOnly": true,
    "symbol": "A",
    "segments": [
     {
      "name": "Total revenue",
-     "cur": 6948,
-     "prev": 6510,
-     "growth": 6.7
+     "cur": 7551,
+     "prev": 6948,
+     "growth": 8.7
     }
    ]
   },
