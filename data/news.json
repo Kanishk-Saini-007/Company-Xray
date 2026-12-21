@@ -1,12 +1,250 @@
 {
- "generated": "2026-12-21T14:53:51.833Z",
+ "generated": "2026-12-21T22:29:16.913Z",
  "items": [
+  {
+   "title": "Nike ends lifetime deal with Kevin Durant",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T22:08:34.000Z",
+   "img": null,
+   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "tags": [
+    "NKE"
+   ]
+  },
+  {
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T22:08:11.000Z",
+   "img": null,
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+   "tags": []
+  },
+  {
+   "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+   "link": "https://www.livemint.com/market/anthropic-sinks-as-investors-sell-nasdaq-100-inclusion-rally-11797890203246.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-21T21:56:42.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
+   "summary": "Anthropic PBC shares fell on Monday as investors took gains after a six-day, 33% rally leading up to its inclusion in the Nasdaq 100 Index.",
+   "tags": []
+  },
+  {
+   "title": "AI Chip Financing Is Key Credit Challenge of 2027, JPMorgan Says",
+   "link": "https://www.livemint.com/market/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says-11797889832101.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-21T21:50:31.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
+   "summary": "Finding new ways to fund the enormous capital requirements for artificial intelligence chips will likely be the biggest challenge facing the investment-grade credit market next year, according to JPMorgan Chase & Co.",
+   "tags": []
+  },
+  {
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "src": "CNBC",
+   "region": "US",
+   "time": "2026-12-21T21:47:30.000Z",
+   "img": null,
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "tags": []
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-21T21:43:20.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "tags": []
+  },
+  {
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T21:13:10.000Z",
+   "img": null,
+   "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+   "tags": []
+  },
+  {
+   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T21:07:17.000Z",
+   "img": null,
+   "summary": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+   "tags": []
+  },
+  {
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "src": "CNBC",
+   "region": "US",
+   "time": "2026-12-21T21:05:55.000Z",
+   "img": null,
+   "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "tags": [
+    "COF"
+   ]
+  },
+  {
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T21:04:44.000Z",
+   "img": null,
+   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+   "tags": []
+  },
+  {
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-21T20:46:23.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "tags": [
+    "MSFT"
+   ]
+  },
+  {
+   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T20:06:21.000Z",
+   "img": null,
+   "summary": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+   "tags": []
+  },
+  {
+   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T20:03:45.000Z",
+   "img": null,
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "tags": [
+    "AMZN"
+   ]
+  },
+  {
+   "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
+   "link": "https://www.livemint.com/market/ais-1-trillion-debt-binge-will-force-rates-to-climb-higher-11797882756089.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-21T19:52:35.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market3_1733466045716_1733466057117.png",
+   "summary": "The sheer amount of global borrowing for AI infrastructure in 2026 dominated the fixed-income markets in unprecedented ways, with some even going so far as to suggest that the binge was crowding out US Treasuries, the wo",
+   "tags": []
+  },
+  {
+   "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T19:52:12.000Z",
+   "img": null,
+   "summary": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+   "tags": []
+  },
+  {
+   "title": "How wealthy investors use stock market volatility to save on taxes",
+   "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T19:09:18.000Z",
+   "img": null,
+   "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
+   "tags": []
+  },
+  {
+   "title": "Wall Street higher as investors eye AI, inflation risks",
+   "link": "https://www.livemint.com/market/wall-street-higher-as-investors-eye-ai-inflation-risks-11797879079746.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-21T18:51:19.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
+   "summary": "GLOBAL-MARKETS/ (WRAPUP 6):GLOBAL MARKETS-Wall Street higher as investors eye AI, inflation risks",
+   "tags": []
+  },
+  {
+   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T18:45:08.000Z",
+   "img": null,
+   "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+   "tags": []
+  },
+  {
+   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T18:27:13.000Z",
+   "img": null,
+   "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+   "tags": []
+  },
+  {
+   "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+   "link": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T17:51:04.000Z",
+   "img": null,
+   "summary": "Auction houses posted record sales this year, as a surge in millionaires and billionaires boosted demand for everything from whisky to dinosaur fossils.",
+   "tags": []
+  },
+  {
+   "title": "Carlsberg India's  ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details",
+   "link": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-21T16:17:00.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/AI_1797869221731_Zxys_1797869221849_uqdy_4a45f5ba-a8f2-466a-8e32-34f698093a06_JuGC.png",
+   "summary": "Carlsberg India’s  ₹3,672.80-crore IPO was subscribed 64.76 times, with qualified institutional buyers subscribing 178 times. Allotment is due on December 22, ahead of a proposed December 24 listing on the BSE and NSE. T",
+   "tags": []
+  },
+  {
+   "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2026-12-21T16:04:48.000Z",
+   "img": null,
+   "summary": "Bitcoin's latest correction stems from five factors rather than industry failures: rising US interest rates, institutional ETF outflows, leveraged liquidations, shifting investor money towards AI and quantum computing fe",
+   "tags": []
+  },
+  {
+   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T16:02:38.000Z",
+   "img": null,
+   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+   "tags": []
+  },
   {
    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-21T14:52:48.000Z",
+   "time": "2026-12-21T15:53:48.000Z",
    "img": null,
    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
    "tags": [
@@ -14,16 +252,46 @@
    ]
   },
   {
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "title": "Sudarshan Chemical shares in focus as board considers bonus issue; shares rebound over 50% from March lows",
+   "link": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-shares-in-focus-as-board-considers-bonus-issue-shares-rebound-over-50-from-march-lows-11797865503422.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-21T15:18:04.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Bullish_Chemistry_Market_Surge_1797866036629_3QhK_1797866045253_CRgf_07f33be7-0112-4823-a308-ccfbd3528905_JuOF.png",
+   "summary": "Sudarshan Chemical’s board will consider a bonus share issue on December 24, 2026, subject to shareholder approval. The company has closed its trading window from December 21 to 26. Shares have rebounded 54% from their y",
+   "tags": []
+  },
+  {
+   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-21T14:43:00.000Z",
+   "time": "2026-12-21T15:16:25.000Z",
    "img": null,
-   "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
    "tags": [
-    "COF"
+    "MSFT"
    ]
+  },
+  {
+   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-21T15:09:00.000Z",
+   "img": null,
+   "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+   "tags": []
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-21T14:53:39.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "tags": []
   },
   {
    "title": "Nvidia GPU rental rates fall 7.4% in December; Blackwell prices could decline another 48% in 2027, says Jefferies",
@@ -46,16 +314,6 @@
    "tags": []
   },
   {
-   "title": "China threatens measures against US laws to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-21T14:30:59.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "tags": []
-  },
-  {
    "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
    "link": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
    "src": "CNBC Markets",
@@ -63,36 +321,6 @@
    "time": "2026-12-21T14:15:01.000Z",
    "img": null,
    "summary": "We asked job seekers of the internet about the worst advice they're hearing to get hired. The responses poured in.",
-   "tags": []
-  },
-  {
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-21T14:10:04.000Z",
-   "img": null,
-   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-   "tags": []
-  },
-  {
-   "title": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-   "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-21T14:06:43.000Z",
-   "img": null,
-   "summary": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
-   "tags": []
-  },
-  {
-   "title": "Treasury yields rise as holiday-shortened week begins",
-   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-21T14:05:11.000Z",
-   "img": null,
-   "summary": "U.S. Treasury yields were slightly higher on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
    "tags": []
   },
   {
@@ -116,13 +344,13 @@
    "tags": []
   },
   {
-   "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
-   "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-21T13:53:03.000Z",
+   "time": "2026-12-21T13:15:01.000Z",
    "img": null,
-   "summary": "Futures are in the green, looking to extend last week's three-day winning streak.",
+   "summary": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
    "tags": []
   },
   {
@@ -136,25 +364,13 @@
    "tags": []
   },
   {
-   "title": "Dow Jones Live Updates: US stocks open higher as megacaps boost year-end rally hopes",
+   "title": "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
    "src": "Economic Times",
    "region": "India",
    "time": "2026-12-21T12:33:58.000Z",
    "img": null,
    "summary": "",
-   "tags": [
-    "DOW"
-   ]
-  },
-  {
-   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-21T12:26:24.000Z",
-   "img": null,
-   "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
    "tags": []
   },
   {
@@ -255,16 +471,6 @@
    "time": "2026-12-21T10:29:41.000Z",
    "img": null,
    "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
-   "tags": []
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-21T10:22:56.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "tags": []
   },
   {
@@ -415,16 +621,6 @@
    ]
   },
   {
-   "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-   "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-21T07:22:50.000Z",
-   "img": null,
-   "summary": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
-   "tags": []
-  },
-  {
    "title": "PVR set for an action-packed H2 with strong content visibility",
    "link": "https://www.livemint.com/market/mark-to-market/pvr-inox-share-price-box-office-collection-entertainment-industry-india-ott-11797834505766.html",
    "src": "Mint",
@@ -552,18 +748,6 @@
    "tags": []
   },
   {
-   "title": "Why small-cap renewable energy stock snapped 7-day losing streak, jumps 9% despite Sensex, Nifty fall? Target, returns",
-   "link": "https://www.livemint.com/market/stock-market-news/sterling-and-wilson-renewable-energy-shares-snapped-7-day-losing-streak-rises-9-despite-sensex-nifty-fall-11797829357885.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-21T05:56:28.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/renew_1797832469942_GRXe_1797832470564_IbkU_34c96f57-9ca2-4e7b-a36a-2f8f7b91c35e_MoUB.png",
-   "summary": "The small-cap stock opened at  ₹154.96 apiece on NSE today, as compared to previous close of  ₹147.84 on Friday last week and touched an intraday high of  ₹162.05 on December 21.",
-   "tags": [
-    "TGT"
-   ]
-  },
-  {
    "title": "Hundreds given free meals at Christmas event",
    "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
    "src": "BBC News",
@@ -581,28 +765,6 @@
    "time": "2026-12-21T05:25:18.000Z",
    "img": null,
    "summary": "Global markets face a volatile 2027 as geopolitical tensions, inflation, rising interest rates and recession fears cloud the outlook. Investors will track US inflation data and key economic indicators from China and Japa",
-   "tags": []
-  },
-  {
-   "title": "Adani Enterprises shares tanks up to 9% after large block deal; did GQG Partners pare stake? Buy, sell or hold? Advice",
-   "link": "https://www.livemint.com/market/stock-market-news/adani-enterprises-shares-tanks-up-to-9-after-large-block-deal-did-gqg-partners-pare-stake-buy-sell-or-hold-advice-11797827798742.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-21T04:56:11.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Adani_enterprises_shares_1797828859402_d7I8_1797828862816_BgDC_c6272890-4703-4690-82e2-5576f9e9a702_w3Fd.png",
-   "summary": "Adani Enterprises shares fell as much as 9% after a large block deal on Monday. The deal has also sparked speculation over a possible stake sale by GQG Partners.",
-   "tags": [
-    "ADANIENT"
-   ]
-  },
-  {
-   "title": "HAL shares skyrocket 7%; Jefferies sees 25% more returns, says Tejas Mk1A IAF induction key re-rating trigger for stock",
-   "link": "https://www.livemint.com/market/stock-market-news/hal-shares-skyrocket-7-jefferies-sees-25-more-returns-says-tejas-mk1a-iaf-induction-key-re-rating-trigger-for-stock-11797827568872.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-21T04:48:51.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/hal_tejas_stock_1797828402776_TkYS_1797828415997_iZly_1bac4cc2-dc93-468e-918d-a1dd2ea05a3b_TXVy.jpg",
-   "summary": "HAL share price: Reports said that Tejas Mk1A induction has been cleared for induction by the IAF. The aircraft has been built by HAL and accounts for 45% of the company's order book.",
    "tags": []
   },
   {
@@ -626,38 +788,6 @@
    "tags": []
   },
   {
-   "title": "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
-   "link": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-ai-stock-jumps-12-50-after-reinstatement-of-jensen-huang-as-company-ceo-will-rally-continue-11797824580822.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-21T04:40:06.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/NVIDIA_stock_Share_Price_Jensen_Huang_News_1797824972270_Ag49_1797824972414_WwhS_36666b4a-8832-4ade-8523-3f4202025bfb_QpXw.png",
-   "summary": "NVIDIA share price: AI stock has risen from $125.53 to $141.22 per share after reinstatement of Jensen Huang as company CEO, delivering 12.50% rturns to shareholders in one month",
-   "tags": [
-    "NVDA"
-   ]
-  },
-  {
-   "title": "Samvardhana Motherson’s twin buys could power growth beyond auto components",
-   "link": "https://www.livemint.com/market/mark-to-market/samvardhana-motherson-imi-akebono-acquisitions-11797822732678.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-21T04:37:29.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/2-0-819551041-mothersonsumihires-0_1679559738698_1691680520303_1797826806578_ELUG_38df9703-2acc-417e-8e14-9b01b334279e_wcrm.jpg",
-   "summary": "The IMI and Akebono acquisitions could broaden the company’s product portfolio, add new growth engines and address its dependence on a few key segments.",
-   "tags": []
-  },
-  {
-   "title": "56% rise in a year! Small-cap stock jumps 8% on Spanish Aerospace acquisition deal | What should investors do?",
-   "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-belrise-industries-jumps-8-after-acquisition-of-spanish-defence-firm-what-should-investors-do-11797825521640.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-21T04:29:36.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/Bela_1797827318439_p0tZ_1797827318556_wiUX_e1f543d8-a5b5-406a-a82d-0d73342e31d6_0e4d.png",
-   "summary": "The small-cap stock opened at  ₹258.02 apiece on NSE today, as compared to previous close of  ₹242.23 on Friday last week and touched an intraday high of  ₹262 on December 21.",
-   "tags": []
-  },
-  {
    "title": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
    "link": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
    "src": "Economic Times",
@@ -668,7 +798,7 @@
    "tags": []
   },
   {
-   "title": "Gold, silver pare gains, slip up to 0.5%; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
+   "title": "Gold, silver pare gains, slip up to 0.5%; US inflation data, Fed rate outlook in focus: Gold Silver Rates Highlights",
    "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
    "src": "Economic Times",
    "region": "India",
@@ -695,136 +825,6 @@
    "time": "2026-12-21T04:09:55.000Z",
    "img": null,
    "summary": "Five Nifty200 stocks appeared on StockEdge's White Marubozu bullish scanner on December 21, indicating strong buying momentum during the session. Sun Pharma, Cipla and Bank of India were among the stocks showing the cand",
-   "tags": []
-  },
-  {
-   "title": "Nvidia customer Megaspeed could face further action in Singapore",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-21T03:38:01.000Z",
-   "img": null,
-   "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-   "tags": []
-  },
-  {
-   "title": "Positive Trend: BSE among 6 stocks that closed above VWAP",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-trend-bse-among-6-stocks-that-closed-above-vwap/slideshow/136909608.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T03:21:30.000Z",
-   "img": null,
-   "summary": "Six Nifty500 stocks closed over 2% above their respective Volume-Weighted Average Prices (VWAPs) on December 21, according to StockEdge's technical scan data, signalling positive price action.",
-   "tags": []
-  },
-  {
-   "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/136909241.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T02:58:56.000Z",
-   "img": null,
-   "summary": "Four Nifty500 stocks closed above their respective 200-day moving averages on December 18, signalling a potential positive trend, according to StockEdge's technical scan data.",
-   "tags": []
-  },
-  {
-   "title": "Oil prices rise on supply worries stoked by Middle East attacks",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T02:05:39.000Z",
-   "img": null,
-   "summary": "Oil prices climbed on Monday as attacks on regional energy infrastructure and tankers intensified concerns over supply and shipping. Brent rose 0.53% to $90.50, while February WTI futures added 0.62% to $81.19 a barrel. ",
-   "tags": []
-  },
-  {
-   "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T02:03:09.000Z",
-   "img": null,
-   "summary": "The dollar eased from recent highs Monday but remained supported as traders awaited inflation data and central-bank minutes. The euro and pound edged higher; the yen gained, while Australian and New Zealand dollars barel",
-   "tags": []
-  },
-  {
-   "title": "Gold rises as markets await US inflation data for Fed rate clues",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T02:01:00.000Z",
-   "img": null,
-   "summary": "Gold rose 0.6 per cent in Asia on Monday after a 1 per cent previous-session fall, while US futures gained 0.5 per cent. Bullion remained nearly 2 per cent lower for the week. Investors awaited Wednesday’s US PCE inflati",
-   "tags": []
-  },
-  {
-   "title": "Stock Market Highlights: Sensex settles 377 pts lower post CAS, Nifty below 25,600",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T01:41:25.000Z",
-   "img": null,
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Fed to look beyond moderation in preferred inflation gauge",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T01:23:52.000Z",
-   "img": null,
-   "summary": "US inflation is forecast to cool in November but stay above the Federal Reserve’s target, with policymakers tracking energy costs, tariffs, demand and a surge in AI investment. In Asia, Tokyo inflation could climb as tra",
-   "tags": []
-  },
-  {
-   "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
-   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T01:05:27.000Z",
-   "img": null,
-   "summary": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, ",
-   "tags": []
-  },
-  {
-   "title": "Global Market Today: Asian stocks open higher following Wall Street gains",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-21T00:49:54.000Z",
-   "img": null,
-   "summary": "Asian equities climbed after Wall Street advanced, with positive artificial intelligence news lifting regional sentiment. Investors mostly ignored proposed US export controls, though analysts warned that restrictions on ",
-   "tags": []
-  },
-  {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-21T00:43:14.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "tags": []
-  },
-  {
-   "title": "We're optimistic about the new Spanish government",
-   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-21T00:27:51.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
-   "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-   "tags": []
-  },
-  {
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
-   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-20T22:39:30.000Z",
-   "img": null,
-   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
    "tags": []
   }
  ]
