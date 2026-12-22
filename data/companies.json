@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:01:10.960Z",
+ "generated": "2026-12-22T01:00:14.381Z",
  "companies": [
   {
    "id": "AAPL",
@@ -27692,7 +27692,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "SUN COMMUNITIES, INC Form 10-K (SEC EDGAR)",
+   "source": "SUN COMMUNITIES INC Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/912593/000091259326000086/",
    "filed": "2026-02-25",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Real Estate.",
@@ -27788,7 +27788,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2026-10-02, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "Skyworks Solutions, Inc. Form 10-K (SEC EDGAR)",
+   "source": "SKYWORKS SOLUTIONS, INC. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/",
    "filed": "2026-11-10",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Information Technology.",
