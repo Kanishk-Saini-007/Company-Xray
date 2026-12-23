@@ -1,14 +1,84 @@
 {
- "generated": "2026-12-22T19:07:23.254Z",
+ "generated": "2026-12-23T00:20:03.297Z",
  "items": [
   {
-   "title": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
-   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "title": "Why TV prices are beating inflation",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-23T00:01:37.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "tags": []
+  },
+  {
+   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-22T19:03:40.000Z",
+   "time": "2026-12-22T23:45:21.000Z",
    "img": null,
-   "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+   "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+   "tags": []
+  },
+  {
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T23:24:32.000Z",
+   "img": null,
+   "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+   "tags": []
+  },
+  {
+   "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T23:12:44.000Z",
+   "img": null,
+   "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+   "tags": []
+  },
+  {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T22:38:03.000Z",
+   "img": null,
+   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "tags": []
+  },
+  {
+   "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+   "link": "https://www.livemint.com/market/gold-drop-extends-as-traders-weigh-energy-driven-inflation-risks-11797977297084.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-22T22:08:16.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
+   "summary": "Gold slid as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest-rates.",
+   "tags": []
+  },
+  {
+   "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
+   "link": "https://www.livemint.com/market/bitcoin-rallies-after-anthropic-research-on-quantum-threat-11797976079200.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-22T21:47:58.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+   "summary": "Bitcoin rallied after Anthropic published research on GitHub — a popular collaboration platform for software platform developers — examining how digital wallets could withstand the threat of quantum computing.",
+   "tags": []
+  },
+  {
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "src": "BBC News",
+   "region": "World",
+   "time": "2026-12-22T21:37:36.000Z",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg",
+   "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
    "tags": []
   },
   {
@@ -16,9 +86,93 @@
    "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2026-12-22T18:49:03.000Z",
+   "time": "2026-12-22T21:22:48.000Z",
    "img": null,
    "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+   "tags": []
+  },
+  {
+   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T21:20:44.000Z",
+   "img": null,
+   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+   "tags": []
+  },
+  {
+   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+   "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T21:19:22.000Z",
+   "img": null,
+   "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+   "tags": [
+    "CMCSA"
+   ]
+  },
+  {
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T21:02:42.000Z",
+   "img": null,
+   "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+   "tags": []
+  },
+  {
+   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T20:17:23.000Z",
+   "img": null,
+   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+   "tags": []
+  },
+  {
+   "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
+   "link": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T20:15:02.000Z",
+   "img": null,
+   "summary": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
+   "tags": [
+    "SBUX"
+   ]
+  },
+  {
+   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T19:55:42.000Z",
+   "img": null,
+   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+   "tags": []
+  },
+  {
+   "title": "US yields subdued as oil climb offsets drop in stocks",
+   "link": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2026-12-22T19:42:39.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+   "summary": "USA-BONDS/ (UPDATE 1, GRAPHIC):TREASURIES-US yields subdued as oil climb offsets drop in stocks",
+   "tags": []
+  },
+  {
+   "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "src": "CNBC Markets",
+   "region": "US",
+   "time": "2026-12-22T19:14:27.000Z",
+   "img": null,
+   "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
    "tags": []
   },
   {
@@ -32,26 +186,6 @@
    "tags": []
   },
   {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-22T18:40:49.000Z",
-   "img": null,
-   "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-   "tags": []
-  },
-  {
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-22T18:25:04.000Z",
-   "img": null,
-   "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-   "tags": []
-  },
-  {
    "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
    "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
    "src": "CNBC Markets",
@@ -59,26 +193,6 @@
    "time": "2026-12-22T18:18:48.000Z",
    "img": null,
    "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
-   "tags": []
-  },
-  {
-   "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-   "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-22T17:52:32.000Z",
-   "img": null,
-   "summary": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-   "tags": []
-  },
-  {
-   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-   "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-22T17:30:01.000Z",
-   "img": null,
-   "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
    "tags": []
   },
   {
@@ -186,18 +300,6 @@
    "tags": []
   },
   {
-   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-22T15:46:19.000Z",
-   "img": null,
-   "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-   "tags": [
-    "CMCSA"
-   ]
-  },
-  {
    "title": "Christmas tree indicator points to cautious consumer spending",
    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
    "src": "CNBC",
@@ -238,16 +340,6 @@
    "time": "2026-12-22T15:02:11.000Z",
    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "tags": []
-  },
-  {
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-22T14:59:50.000Z",
-   "img": null,
-   "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
    "tags": []
   },
   {
@@ -341,7 +433,7 @@
    "tags": []
   },
   {
-   "title": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
+   "title": "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
    "src": "Economic Times",
    "region": "India",
@@ -682,28 +774,6 @@
    "tags": []
   },
   {
-   "title": "This small-cap defence share skyrockets 15% after 38% rise in a month | Should you buy, sell or hold? Target, stop-loss",
-   "link": "https://www.livemint.com/market/stock-market-news/smallcap-defense-share-tonbo-imaging-india-skyrockets-15-after-38-rise-in-a-month-check-target-price-stoploss-11797923403416.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-22T08:04:57.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Tonbo_imaging_1797926642538_KTUR_1797926642652_ttgp_a39f838d-783e-4cbd-8e47-054bc5eee1bd_g68u.png",
-   "summary": "Small-cap defence stock opened at  ₹1,746 apiece on NSE today, as compared to the previous close of  ₹1,727 on Monday, and touched an intraday high of  ₹2,047 on December 22.",
-   "tags": [
-    "TGT"
-   ]
-  },
-  {
-   "title": "Dividend, distribution record date: Last chance to buy Bambino, Digital Fibre, Intelligent Supply Chain Trust for payout",
-   "link": "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-22T07:59:17.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Ghreheh_1797926220194_Umm3_1797926255772_ke2e_cd0c7ea9-a63a-49fe-944e-c81eb171880d_IuiJ.png",
-   "summary": "Bambino Agro Industries, Digital Fibre Infrastructure Trust and Intelligent Supply Chain Infrastructure Trust have set December 23, 2026, as the record date for dividends or income distributions.",
-   "tags": []
-  },
-  {
    "title": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
    "link": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms",
    "src": "Economic Times",
@@ -711,16 +781,6 @@
    "time": "2026-12-22T07:58:53.000Z",
    "img": null,
    "summary": "Religare Broking has named 10 stock picks for 2027, with upside of up to 28% from Monday's close. The brokerage expects the next phase of growth to reward businesses with sustainable earnings.",
-   "tags": []
-  },
-  {
-   "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar",
-   "link": "https://www.livemint.com/market/stock-market-news/why-market-is-down-today-sensex-crashes-1100-points-nifty-50-near-25-300-top-3-reasons-for-stock-market-crash-11797923028293.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2026-12-22T07:57:04.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Stock_market_today_Crash_Sensex_today_Nifty_50_1797923333382_SyfP_1797923333576_muuS_444dac97-4450-4066-b304-64eb3cd7bdae_31ch.jpg",
-   "summary": "Stock market today: The BSE Sensex today opened with a downside gap at 83,191 and soon touched an intraday low of 82,256, logging over 1,000 points loss on Tuesday",
    "tags": []
   },
   {
@@ -761,69 +821,6 @@
    "time": "2026-12-22T06:16:27.000Z",
    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8c9/live/573a5340-fdee-11f1-aeca-836e7cd560a6.jpg",
    "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
-   "tags": []
-  },
-  {
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "src": "CNBC",
-   "region": "US",
-   "time": "2026-12-22T05:53:00.000Z",
-   "img": null,
-   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-   "tags": []
-  },
-  {
-   "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-22T04:33:55.000Z",
-   "img": null,
-   "summary": "The rupee fell 14 paise to 92.54 against the dollar on Tuesday as equities weakened, the dollar strengthened and oil remained near USD 90 a barrel. The dollar index reached 106.27 ahead of US PCE data due before Wednesda",
-   "tags": []
-  },
-  {
-   "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-22T04:21:01.000Z",
-   "img": null,
-   "summary": "The Nifty IT index faced its worst year since the global financial crisis before recovering in the first and second quarters of FY27",
-   "tags": [
-    "INFY",
-    "WIPRO"
-   ]
-  },
-  {
-   "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/titagarh-rail-systems-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136938641.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-22T03:55:22.000Z",
-   "img": null,
-   "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price.",
-   "tags": []
-  },
-  {
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "src": "BBC News",
-   "region": "World",
-   "time": "2026-12-22T03:30:59.000Z",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
-   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "tags": []
-  },
-  {
-   "title": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-22T03:28:27.000Z",
-   "img": null,
-   "summary": "VWAP represents the average price at which a stock traded during the day, weighted by trading volume.",
    "tags": []
   }
  ]
