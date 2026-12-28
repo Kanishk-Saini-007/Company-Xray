@@ -2,7 +2,7 @@
 // Company X-Ray. Plain JS, no libraries. Data: data/companies.json (SEC EDGAR + curated filings),
 // data/prices.json (Yahoo snapshot refreshed by GitHub Actions). Live prices are attempted in the browser.
 const $ = s => document.querySelector(s);
-const state = { companies: [], prices: {}, snapshot: null, id: null, market: ['All', 'US', 'India', 'Global'].includes(localStorage.getItem('xray_market')) ? localStorage.getItem('xray_market') : 'All', sort: ['growth', 'rev'].includes(localStorage.getItem('xray_sort')) ? localStorage.getItem('xray_sort') : 'growth', range: (r => r === 'ytd' ? 'ytd' : [21, 126, 252].includes(+r) ? +r : 252)(localStorage.getItem('xray_range')), live: {}, q: '' };
+const state = { companies: [], prices: {}, snapshot: null, id: null, market: ['All', 'US', 'India', 'Global'].includes(localStorage.getItem('xray_market')) ? localStorage.getItem('xray_market') : 'All', sort: ['growth', 'rev'].includes(localStorage.getItem('xray_sort')) ? localStorage.getItem('xray_sort') : 'growth', range: (r => r === 'ytd' ? 'ytd' : [21, 126, 252].includes(+r) ? +r : 252)(localStorage.getItem('xray_range')), live: {}, q: '', limit: 120 };
 const YAHOO = { BLUESTARCO: 'BLUESTARCO.NS', DEEPAKNTR: 'DEEPAKNTR.NS', VOLTAS: 'VOLTAS.NS', DLF: 'DLF.NS', DABUR: 'DABUR.NS', ESCORTS: 'ESCORTS.NS', SRF: 'SRF.NS', TECHM: 'TECHM.NS', BAJAJFINSV: 'BAJAJFINSV.NS', VEDL: 'VEDL.NS', GODREJCP: 'GODREJCP.NS', ONGC: 'ONGC.NS', PIDILITIND: 'PIDILITIND.NS', TATACONSUM: 'TATACONSUM.NS', IOC: 'IOC.NS', HAVELLS: 'HAVELLS.NS', GRASIM: 'GRASIM.NS', DRREDDY: 'DRREDDY.NS', POWERGRID: 'POWERGRID.NS', ADANIENT: 'ADANIENT.NS', TATAPOWER: 'TATAPOWER.NS', KOTAKBANK: 'KOTAKBANK.NS', AXISBANK: 'AXISBANK.NS', SBIN: 'SBIN.NS', TMPV: 'TMPV.NS', HDFCBANK: 'HDFCBANK.NS', ICICIBANK: 'ICICIBANK.NS', AAPL: 'AAPL', MSFT: 'MSFT', AMZN: 'AMZN', GOOGL: 'GOOGL', TSLA: 'TSLA', NVDA: 'NVDA', META: 'META', DIS: 'DIS', NKE: 'NKE', WMT: 'WMT', KO: 'KO', RELIANCE: 'RELIANCE.NS', HUL: 'HINDUNILVR.NS', NESTLE: 'NESN.SW', TCS: 'TCS.NS', ADBE: 'ADBE', BA: 'BA', BBY: 'BBY', CAT: 'CAT', CCL: 'CCL', CMG: 'CMG', DE: 'DE', DHR: 'DHR', DLTR: 'DLTR', DOW: 'DOW', DVN: 'DVN', EOG: 'EOG', ETN: 'ETN', F: 'F', GE: 'GE', HAL: 'HAL', HON: 'HON', IQV: 'IQV', ISRG: 'ISRG', JNJ: 'JNJ', LIN: 'LIN', LMT: 'LMT', LUV: 'LUV', MA: 'MA', MCD: 'MCD', MCO: 'MCO', MLM: 'MLM', MSCI: 'MSCI', NEM: 'NEM', ORCL: 'ORCL', PAYX: 'PAYX', PH: 'PH', PYPL: 'PYPL', REGN: 'REGN', RIVN: 'RIVN', ROK: 'ROK', RSG: 'RSG', RTX: 'RTX', SBUX: 'SBUX', SHOP: 'SHOP', SLB: 'SLB', SNOW: 'SNOW', SYK: 'SYK', T: 'T', TGT: 'TGT', TMO: 'TMO', TMUS: 'TMUS', TXT: 'TXT', V: 'V', YUM: 'YUM', NUE: 'NUE', ITC: 'ITC.NS', BHARTIARTL: 'BHARTIARTL.NS', LT: 'LT.NS', TITAN: 'TITAN.NS', MM: 'M&M.NS', INFY: 'INFY.NS', SUNPHARMA: 'SUNPHARMA.NS', ETERNAL: 'ETERNAL.NS', TATASTEEL: 'TATASTEEL.NS', HINDALCO: 'HINDALCO.NS', HCLTECH: 'HCLTECH.NS', WIPRO: 'WIPRO.NS', BKNG: 'BKNG', CME: 'CME', DAL: 'DAL', UAL: 'UAL', DG: 'DG', CRM: 'CRM', COST: 'COST', TXN: 'TXN', MPC: 'MPC', VLO: 'VLO', VMC: 'VMC', MAR: 'MAR', RCL: 'RCL', PSX: 'PSX', HLT: 'HLT', FCX: 'FCX', ZTS: 'ZTS', SPGI: 'SPGI', COP: 'COP', WM: 'WM', ICE: 'ICE', CSCO: 'CSCO', GILD: 'GILD', COIN: 'COIN', AMGN: 'AMGN', ADP: 'ADP', LLY: 'LLY', VZ: 'VZ', OKE: 'OKE', WMB: 'WMB', KMI: 'KMI' };
 const SYM = { USD: '$', INR: 'Rs ', CHF: 'CHF ' };
 
@@ -14,7 +14,11 @@ function money(v, c) { // v is in the company's reporting unit
 }
 const pct = (v, d = 1) => (v > 0 ? '+' : '') + v.toFixed(d) + '%';
 const px = (v, cur) => (SYM[cur] || '') + v.toLocaleString(cur === 'INR' ? 'en-IN' : 'en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const num = (v, d = 0) => Number(v).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+const shortPx = v => v >= 1000 ? Math.round(v).toLocaleString('en-US') : v.toFixed(2);
 const esc = s => String(s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+// The Yahoo symbol: a company record carries one for the bulk list, the hand-written map covers the researched ones.
+const symOf = c => c.symbol || YAHOO[c.id] || c.id;
 
 // ---------- analysis ----------
 function analyse(c) {
@@ -45,27 +49,73 @@ async function timedFetch(url, ms = 6000) {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), ms);
   try { const r = await fetch(url, { signal: ctl.signal }); if (!r.ok) throw new Error(r.status); return await r.json(); } finally { clearTimeout(t); }
 }
-async function fetchLive(id) {
+async function fetchLive(id, ms = 6000) {
   const key = localStorage.getItem('xray_td_key');
   const c = state.companies.find(x => x.id === id);
   if (key && c && c.market === 'US') {
-    try { const j = await timedFetch(`https://api.twelvedata.com/quote?symbol=${YAHOO[id]}&apikey=${encodeURIComponent(key)}`); if (j.close) return { price: +j.close, prev: +j.previous_close, time: Math.floor(Date.now() / 1000), hi: +j.fifty_two_week?.high || undefined, lo: +j.fifty_two_week?.low || undefined, via: 'Twelve Data' }; } catch (e) { }
+    try { const j = await timedFetch(`https://api.twelvedata.com/quote?symbol=${encodeURIComponent(symOf(c))}&apikey=${encodeURIComponent(key)}`, ms); if (j.close) return { price: +j.close, prev: +j.previous_close, time: Math.floor(Date.now() / 1000), hi: +j.fifty_two_week?.high || undefined, lo: +j.fifty_two_week?.low || undefined, via: 'Twelve Data' }; } catch (e) { }
   }
-  const y = `https://query2.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(YAHOO[id])}?range=5d&interval=1d`;
+  const y = `https://query2.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symOf(c))}?range=5d&interval=1d`;
   const routes = [y, 'https://api.allorigins.win/raw?url=' + encodeURIComponent(y), 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(y)];
   for (const u of routes) {
     try {
-      const res = (await timedFetch(u)).chart.result[0], j = res.meta;
+      const res = (await timedFetch(u, ms)).chart.result[0], j = res.meta;
       const cl = (res.indicators.quote[0].close || []).filter(v => v != null);
       if (j.regularMarketPrice) return { price: j.regularMarketPrice, prev: cl.length > 1 ? cl[cl.length - 2] : undefined, time: j.regularMarketTime, hi: j.fiftyTwoWeekHigh, lo: j.fiftyTwoWeekLow, via: 'Yahoo Finance' };
     } catch (e) { }
   }
   return null;
 }
+// Live quotes for the rows in view, one at a time. Two misses in a row and the pass stops for the
+// session: if the browser cannot reach a quote source, asking 1,237 more times only wastes time.
+const liveQ = { ids: [], busy: false, fails: 0, off: false, at: {} };
+function queueLive(ids) {
+  if (liveQ.off) return;
+  const now = Date.now();
+  for (const id of ids) {
+    if (liveQ.ids.includes(id) || (liveQ.at[id] && now - liveQ.at[id] < 180000)) continue;
+    liveQ.ids.push(id);
+  }
+  pumpLive();
+}
+async function pumpLive() {
+  if (liveQ.busy || liveQ.off) return;
+  liveQ.busy = true;
+  while (liveQ.ids.length && !liveQ.off) {
+    const id = liveQ.ids.shift();
+    const r = await fetchLive(id, 4000);
+    liveQ.at[id] = Date.now();
+    if (r) { liveQ.fails = 0; state.live[id] = r; paintRow(id); if (id === state.id) paintQuote(); }
+    else if (++liveQ.fails >= 2) { liveQ.off = true; liveQ.ids.length = 0; }
+    await new Promise(res => setTimeout(res, 400));
+  }
+  liveQ.busy = false;
+}
+// Repaint one sidebar row in place so the list does not jump while quotes arrive.
+function paintRow(id) {
+  const el = document.querySelector('#list .item[data-id="' + (window.CSS && CSS.escape ? CSS.escape(id) : id) + '"]');
+  const c = state.companies.find(x => x.id === id), l = latest(id);
+  if (!el || !c || !l) return;
+  const box = el.querySelector('.px'); if (!box) return;
+  const ch = l.prev ? (l.price / l.prev - 1) * 100 : null;
+  box.innerHTML = px(l.price, c.currency) + (ch != null ? `<i class="${ch >= 0 ? 'up' : 'dn'}">${pct(ch, 2)}</i>` : '');
+  el.classList.toggle('islive', !!l.live);
+}
+function paintQuote() { renderTop(); renderChart(); renderTrending(); }
+// The rows currently inside the list viewport, so a refresh quotes what the reader can see.
+function visibleRowIds() {
+  const list = $('#list'); if (!list) return [];
+  const box = list.getBoundingClientRect();
+  return [...list.querySelectorAll('.item')].filter(el => {
+    const r = el.getBoundingClientRect();
+    return r.bottom > box.top && r.top < box.bottom;
+  }).map(el => el.dataset.id);
+}
 async function refreshLive(id) {
   const r = await fetchLive(id);
-  if (r) state.live[id] = r; else delete state.live[id];
+  if (r) { state.live[id] = r; liveQ.off = false; } else delete state.live[id];
   renderList(); renderTrending(); if (state.id === id) { renderTop(); renderChart(); renderStats(); renderPitch(); }
+  if (r) queueLive(visibleRowIds());
 }
 
 // ---------- render ----------
@@ -73,40 +123,70 @@ function visible() {
   const q = state.q.toLowerCase();
   return state.companies.filter(c => (state.market === 'All' || c.market === state.market) && (!q || (c.name + ' ' + c.id).toLowerCase().includes(q)));
 }
-function spark(id, w = 56, h = 20) {
-  const s = series(id); if (!s || !s.pts || s.pts.length < 10) return '';
+// tone pins the line to the day's direction so it never disagrees with the number beside it.
+function spark(id, w = 56, h = 20, stretch = false, tone = '') {
+  const s = series(id);
+  if (!s || !s.pts || s.pts.length < 10) return `<span class="spark-empty" style="width:${w}px"></span>`;
   const vs = s.pts.slice(-60).map(p => p[1]);
   const mn = Math.min(...vs), mx = Math.max(...vs), rg = mx - mn || 1;
   const up = vs[vs.length - 1] >= vs[0];
   const d = vs.map((v, i) => (i ? 'L' : 'M') + (i / (vs.length - 1) * w).toFixed(1) + ' ' + (2 + (1 - (v - mn) / rg) * (h - 4)).toFixed(1)).join(' ');
-  return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="${up ? '#3ed598' : '#ff6a5c'}" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
+  return `<svg class="spark${stretch ? ' stretch' : ''}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"${stretch ? ' preserveAspectRatio="none"' : ''} aria-hidden="true"><path d="${d}" fill="none" stroke="${tone === 'up' ? 'var(--up)' : tone === 'dn' ? 'var(--dn)' : up ? 'var(--up)' : 'var(--dn)'}" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
 }
 function renderTabs() {
   $('#tabs').innerHTML = ['All', 'US', 'India', 'Global'].map(m => `<button class="${state.market === m ? 'on' : ''}" data-m="${m}">${m}</button>`).join('');
 }
+// One row of the company list. The price block is replaced in place when a live quote lands.
+function rowHTML(c) {
+  const l = latest(c.id);
+  const ch = l && l.prev ? (l.price / l.prev - 1) * 100 : null;
+  return `<button class="item ${c.id === state.id ? 'on' : ''}${l && l.live ? ' islive' : ''}" data-id="${c.id}"><span class="nm"><b>${esc(c.name)}</b><small>${esc(symOf(c))} &middot; ${esc(c.exchange)}</small></span><span class="rt">${spark(c.id, 56, 20, false, ch == null ? '' : ch >= 0 ? 'up' : 'dn')}<span class="px">${l ? px(l.price, c.currency) : '-'}${ch != null ? `<i class="${ch >= 0 ? 'up' : 'dn'}">${pct(ch, 2)}</i>` : ''}</span></span></button>`;
+}
+// The list holds 1,237 rows; render a page of them and grow it on demand so scrolling stays smooth.
+const PAGE = 120;
+let rowObs = null;
+function observeRows() {
+  if (!('IntersectionObserver' in window)) return;
+  if (rowObs) rowObs.disconnect();
+  rowObs = new IntersectionObserver(entries => {
+    const ids = entries.filter(e => e.isIntersecting).map(e => e.target.dataset.id);
+    if (ids.length) queueLive(ids);
+  }, { root: $('#list'), rootMargin: '160px' });
+  document.querySelectorAll('#list .item').forEach(el => rowObs.observe(el));
+}
 function renderList() {
   const vis = visible();
-  const count = `<p class="count">${vis.length}${state.q ? ' of ' + state.companies.length : ''} companies</p>`;
-  $('#list').innerHTML = count + (vis.map(c => {
-    const l = latest(c.id); const ch = l && l.prev ? (l.price / l.prev - 1) * 100 : null;
-    return `<button class="item ${c.id === state.id ? 'on' : ''}" data-id="${c.id}"><span class="nm"><b>${esc(c.name)}</b><small>${esc(YAHOO[c.id])} &middot; ${esc(c.exchange)}</small></span><span class="rt">${spark(c.id)}<span class="px">${l ? px(l.price, c.currency) : '-'}${ch != null ? `<i class="${ch >= 0 ? 'up' : 'dn'}">${pct(ch, 2)}</i>` : ''}</span></span></button>`;
-  }).join('') || '<p class="err">No match.</p>');
+  const shown = vis.slice(0, state.limit);
+  const count = `<p class="count"><span><b>${num(vis.length)}</b>${state.q ? ' of ' + num(state.companies.length) : ''} companies</span>${liveQ.off ? '' : '<span class="lvkey">live on view</span>'}</p>`;
+  const more = vis.length > shown.length
+    ? `<button class="more" data-more="1">Show ${num(Math.min(PAGE, vis.length - shown.length))} more <span>${num(vis.length - shown.length)} left</span></button>` : '';
+  $('#list').innerHTML = shown.length ? count + shown.map(rowHTML).join('') + more : '<p class="err">No match.</p>';
+  observeRows();
 }
-// Biggest 1-day moves across covered companies, computed from the two latest saved Yahoo closes.
+// Biggest 1-day moves across covered companies, computed from the two latest closes (or a live quote).
 function movers() {
-  return state.companies.map(c => {
+  const rows = [];
+  for (const c of state.companies) {
     const l = latest(c.id);
-    if (!l || !l.prev) return null;
-    return { c, l, chg: (l.price / l.prev - 1) * 100 };
-  }).filter(Boolean).sort((a, b) => Math.abs(b.chg) - Math.abs(a.chg)).slice(0, 5);
+    if (!l || !l.prev) continue;
+    rows.push({ c, l, chg: (l.price / l.prev - 1) * 100 });
+  }
+  return rows.sort((a, b) => b.chg - a.chg);
 }
+// The "In discussion today" strip: four biggest gainers and four biggest fallers on the day.
 function renderTrending() {
   const el = $('#trending'); if (!el || !state.companies.length) return;
-  const m = movers();
-  const g = state.generated ? new Date(state.generated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'unknown';
-  el.innerHTML = `<span class="trend-label">Biggest movers</span>` + m.map(({ c, l, chg }) =>
-    `<button class="trend-chip ${c.id === state.id ? 'on' : ''}" data-id="${c.id}" title="${esc(c.name)}"><b>${esc(c.id)}</b><span class="tp">${px(l.price, c.currency)}</span><i class="${chg >= 0 ? 'up' : 'dn'}">${chg >= 0 ? '&#9650;' : '&#9660;'} ${Math.abs(chg).toFixed(2)}%</i></button>`
-  ).join('') + `<span class="trend-note" title="The five covered companies with the biggest move between the two latest saved Yahoo Finance daily closes (saved ${esc(g)}). Computed in your browser. Not a recommendation.">1-day move, saved Yahoo closes</span>`;
+  const rows = movers();
+  const pick = [...rows.slice(0, 4), ...rows.slice(-4).reverse()];
+  el.innerHTML = pick.map(({ c, l, chg }) => `<button class="lead-card ${chg >= 0 ? 'up' : 'dn'}${c.id === state.id ? ' on' : ''}" data-id="${c.id}" title="${esc(c.name)} · ${esc(c.exchange)}">
+      <span class="lc-top"><b>${esc(symOf(c))}</b><i class="${chg >= 0 ? 'up' : 'dn'}">${chg >= 0 ? '&#9650;' : '&#9660;'} ${Math.abs(chg).toFixed(2)}%</i></span>
+      <span class="lc-nm">${esc(c.name)}</span>
+      <span class="lc-mid"><span class="lc-px">${px(l.price, c.currency)}</span><em>${chg >= 0 ? '+' : '-'}${px(Math.abs(l.price - l.prev), c.currency)}</em></span>
+      <span class="lc-spark">${spark(c.id, 120, 20, true, chg >= 0 ? 'up' : 'dn')}</span>
+    </button>`).join('');
+  const g = state.generated ? new Date(state.generated) : null;
+  const note = $('#leadNote');
+  if (note) note.textContent = `Largest one-day moves across ${num(state.companies.length)} covered companies \u00b7 ${g ? 'closes saved ' + g.toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) : 'saved closes'} \u00b7 rebuilt each time the daily price snapshot refreshes`;
 }
 function badge(id) {
   const l = latest(id); if (!l) return '';
@@ -126,10 +206,13 @@ function renderTop() {
   const ch = l && l.prev ? l.price - l.prev : null, chp = ch != null ? ch / l.prev * 100 : null;
   const pos = rangePosition(l);
   const first = s?.pts[0]?.[1], r1 = l && first ? (l.price / first - 1) * 100 : null;
-  const stat = (label, inner) => `<div class="stat"><small>${label}</small><b>${inner}</b></div>`;
-  $('#top').innerHTML = `<div class="th-row"><div><h1>${esc(c.name)}</h1><div class="chips"><span class="chip">${esc(YAHOO[c.id])}</span><span class="chip">${esc(c.exchange)}</span><span class="chip">${esc(c.market)}</span><span class="chip">${esc(c.currency)}</span>${c.totalOnly ? '<span class="chip">Total revenue only</span>' : ''}</div></div>
-  <div class="bigpx">${l ? `<div class="n">${px(l.price, c.currency)}</div><div class="chgrow">${ch != null ? `<span class="chgpill ${ch >= 0 ? 'up' : 'dn'}">${ch >= 0 ? '+' : ''}${ch.toFixed(2)} (${pct(chp, 2)})</span><span class="vs">vs previous close</span>` : '<span class="vs">Previous close unavailable</span>'}</div>${badge(c.id)}` : '<div class="err">No price data</div>'}</div></div>
-  ${l ? `<div class="statstrip">${stat('Previous close', l.prev ? px(l.prev, c.currency) : '-')}${stat('52-week high', l.hi ? px(l.hi, c.currency) : '-')}${stat('52-week low', l.lo ? px(l.lo, c.currency) : '-')}${stat('1-year return', r1 != null ? `<span class="${r1 >= 0 ? 'up' : 'dn'}">${pct(r1)}</span>` : '-')}<div class="stat"><small>Position in 52w range</small><b>${pos != null ? pos.toFixed(0) + '%' : '-'}</b>${pos != null ? `<div class="meter"><i style="left:${Math.max(2, Math.min(98, pos))}%"></i></div>` : ''}</div>${stat('Exchange', `${esc(c.exchange)} &middot; ${esc(c.currency)}`)}</div>` : ''}`;
+  const firstAt = s?.pts[0]?.[0] ? new Date(s.pts[0][0] * 1000) : null;
+  const stat = (label, inner, sub) => `<div class="stat"><small>${label}</small><b>${inner}</b>${sub ? `<em>${sub}</em>` : ''}</div>`;
+  const fromHigh = l && l.hi ? (l.price / l.hi - 1) * 100 : null;
+  const aboveLow = l && l.lo ? (l.price / l.lo - 1) * 100 : null;
+  $('#top').innerHTML = `<div class="th-row"><div><h1>${esc(c.name)}</h1><div class="chips"><span class="chip">${esc(symOf(c))}</span><span class="chip">${esc(c.exchange)}</span><span class="chip">${esc(c.market)}</span><span class="chip">${esc(c.currency)}</span>${c.totalOnly ? '<span class="chip">Total revenue only</span>' : ''}</div></div>
+  <div class="bigpx">${l ? `<div class="n">${px(l.price, c.currency)}</div><div class="chgrow">${ch != null ? `<span class="chgpill ${ch >= 0 ? 'up' : 'dn'}">${ch >= 0 ? '+' : '-'}${px(Math.abs(ch), c.currency)} (${pct(chp, 2)})</span><span class="vs">vs previous close</span>` : '<span class="vs">Previous close unavailable</span>'}</div>${badge(c.id)}` : '<div class="err">No price data</div>'}</div></div>
+  ${l ? `<div class="statstrip">${stat('Previous close', l.prev ? px(l.prev, c.currency) : '-')}${stat('52-week high', l.hi ? px(l.hi, c.currency) : '-', fromHigh != null ? `<span class="dn">${fromHigh.toFixed(1)}% from here</span>` : '')}${stat('52-week low', l.lo ? px(l.lo, c.currency) : '-', aboveLow != null ? `<span class="up">+${aboveLow.toFixed(1)}% above</span>` : '')}${stat('1-year return', r1 != null ? `<span class="${r1 >= 0 ? 'up' : 'dn'}">${pct(r1)}</span>` : '-', firstAt ? `since ${firstAt.toLocaleDateString([], { month: 'short', year: 'numeric' })}` : '')}${stat('52w range position', pos != null ? pos.toFixed(0) + '%' : '-', pos != null ? `<span class="rangebar" title="52-week low to 52-week high"><i style="left:${Math.max(1.5, Math.min(98.5, pos))}%"></i></span><span class="rlab"><span>${l.lo ? shortPx(l.lo) : ''}</span><span>${l.hi ? shortPx(l.hi) : ''}</span></span>` : '')}${stat('Exchange', `${esc(c.exchange)}<br>${esc(c.currency)}`)}</div>` : ''}`;
 }
 function renderChart() {
   const c = cur(), s = series(c.id), el = $('#chartCard');
@@ -139,19 +222,23 @@ function renderChart() {
     : s.pts.slice(-state.range)).map(p => [p[0], p[1]]);
   const l = latest(c.id); if (l && l.live) pts.push([l.time, l.price]);
   if (pts.length < 2) { el.innerHTML = '<h2>Share price</h2><p class="err">Not enough price history for this window yet.</p>'; return; }
-  const W = 900, H = 300, P = { l: 56, r: 16, t: 14, b: 26 };
+  // Draw at the card's real pixel width so axis labels keep their size on a phone.
+  const wide = (el.clientWidth || 900) >= 620;
+  const W = Math.max(300, Math.round((el.clientWidth || 900) - 44)), H = wide ? 300 : 210;
+  const P = { l: wide ? 58 : 46, r: wide ? 14 : 8, t: 16, b: wide ? 26 : 22 };
   const ys = pts.map(p => p[1]), mn = Math.min(...ys), mx = Math.max(...ys), pad = (mx - mn) * .08 || 1;
   const x = i => P.l + i / (pts.length - 1) * (W - P.l - P.r), y = v => P.t + (1 - (v - (mn - pad)) / (mx - mn + 2 * pad)) * (H - P.t - P.b);
   const d = pts.map((p, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(p[1]).toFixed(1)).join(' ');
-  const up = pts.at(-1)[1] >= pts[0][1], col = up ? '#3ed598' : '#ff6a5c';
-  const ticks = [0, .25, .5, .75, 1].map(f => { const v = mn - pad + f * (mx - mn + 2 * pad); return `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" style="stroke:var(--line)"/><text x="${P.l - 7}" y="${y(v) + 3}" text-anchor="end">${v >= 1000 ? Math.round(v).toLocaleString('en-US') : v.toFixed(1)}</text>`; }).join('');
-  const dl = i => new Date(pts[i][0] * 1000).toLocaleDateString([], { month: 'short', year: '2-digit' });
-  const xl = [0, .33, .66, 1].map(f => { const i = Math.round(f * (pts.length - 1)); return `<text x="${x(i)}" y="${H - 7}" text-anchor="${f === 0 ? 'start' : f === 1 ? 'end' : 'middle'}">${dl(i)}</text>`; }).join('');
+  const up = pts.at(-1)[1] >= pts[0][1], col = up ? 'var(--up)' : 'var(--dn)';
+  const ticks = [0, .25, .5, .75, 1].map(f => { const v = mn - pad + f * (mx - mn + 2 * pad); return `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" style="stroke:var(--line)"/><text x="${P.l - 7}" y="${y(v) + 3.5}" text-anchor="end">${v >= 1000 ? Math.round(v).toLocaleString('en-US') : v.toFixed(1)}</text>`; }).join('');
+  const dl = i => new Date(pts[i][0] * 1000).toLocaleDateString([], wide ? { month: 'short', year: '2-digit' } : { month: 'short' });
+  const xl = [0, .33, .66, 1].map(f => { const i = Math.round(f * (pts.length - 1)); return `<text x="${x(i)}" y="${H - 6}" text-anchor="${f === 0 ? 'start' : f === 1 ? 'end' : 'middle'}">${dl(i)}</text>`; }).join('');
   const ret = (pts.at(-1)[1] / pts[0][1] - 1) * 100;
+  const baseY = y(pts[0][1]);
   el.innerHTML = `<div class="rng">${[[21, '1M'], [126, '6M'], [252, '1Y'], ['ytd', 'YTD']].map(([n, t]) => `<button data-r="${n}" class="${state.range === n ? 'on' : ''}">${t}</button>`).join('')}</div>
-  <h2>Share price trend</h2><p class="sub">${ret >= 0 ? 'Up' : 'Down'} <b class="${ret >= 0 ? 'up' : 'dn'}">${pct(ret)}</b> over the selected window &middot; daily closes from Yahoo Finance</p>
-  <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Price chart">${ticks}${xl}<defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".22"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
-  <path d="${d} L${x(pts.length - 1)} ${H - P.b} L${P.l} ${H - P.b}Z" fill="url(#g)"/><path d="${d}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/><circle cx="${x(pts.length - 1)}" cy="${y(pts.at(-1)[1])}" r="4" fill="${col}"/><circle class="mk" r="5" style="fill:var(--panel)" stroke="${col}" stroke-width="2" style="display:none"/></svg><div class="chartTip" style="display:none;position:absolute;top:8px;left:0;background:var(--panel2);border:1px solid var(--line2);color:var(--tx);padding:5px 11px;border-radius:7px;font:12px Inter,sans-serif;pointer-events:none;white-space:nowrap;z-index:2"></div>`;
+  <h2>Share price trend</h2><p class="sub">${ret >= 0 ? 'Up' : 'Down'} <b class="${ret >= 0 ? 'up' : 'dn'}">${pct(ret)}</b> over the selected window &middot; daily closes from Yahoo Finance${l && l.live ? ' &middot; last point live' : ''}</p>
+  <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Price chart, ${esc(c.name)}">${ticks}<line x1="${P.l}" x2="${W - P.r}" y1="${baseY}" y2="${baseY}" stroke="var(--mut)" stroke-width="1" stroke-dasharray="3 4" opacity=".55"/><text x="${P.l + 4}" y="${baseY - 5}" fill="var(--mut)" font-size="10">start ${px(pts[0][1], c.currency)}</text>${xl}<defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${up ? '#34d08b' : '#ff6b6f'}" stop-opacity=".22"/><stop offset="1" stop-color="${up ? '#34d08b' : '#ff6b6f'}" stop-opacity="0"/></linearGradient></defs>
+  <path d="${d} L${x(pts.length - 1)} ${H - P.b} L${P.l} ${H - P.b}Z" fill="url(#g)"/><path d="${d}" fill="none" stroke="${col}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${x(pts.length - 1)}" cy="${y(pts.at(-1)[1])}" r="3.5" fill="${col}"/><circle class="mk" r="4.5" style="fill:var(--panel);stroke:${up ? '#34d08b' : '#ff6b6f'};stroke-width:2;display:none"/></svg><div class="chartTip" style="display:none;position:absolute;top:8px;left:0;background:var(--panel2);border:1px solid var(--line2);color:var(--tx);padding:5px 11px;border-radius:7px;font:12px var(--mono);pointer-events:none;white-space:nowrap;z-index:2"></div>`;
   el.style.position = 'relative';
   const svgEl = el.querySelector('svg'), tip = el.querySelector('.chartTip'), mkEl = el.querySelector('.mk');
   svgEl.addEventListener('mousemove', e => {
@@ -160,7 +247,7 @@ function renderChart() {
     const i = Math.max(0, Math.min(pts.length - 1, Math.round((fx - P.l) / (W - P.l - P.r) * (pts.length - 1))));
     const [t, v] = pts[i];
     tip.style.display = 'block';
-    tip.style.left = Math.max(4, Math.min(r.width - 170, e.clientX - r.left + 12)) + 'px';
+    tip.style.left = Math.max(4, Math.min(r.width - 190, e.clientX - r.left + 12)) + 'px';
     tip.textContent = new Date(t * 1000).toLocaleDateString([], { day: 'numeric', month: 'short', year: 'numeric' }) + '  ' + px(v, c.currency);
     mkEl.style.display = ''; mkEl.setAttribute('cx', x(i)); mkEl.setAttribute('cy', y(v));
   });
@@ -245,10 +332,11 @@ function renderHonest() {
   const g = state.generated ? new Date(state.generated).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'unknown';
   $('#honest').className = 'card span2 honest';
   $('#honest').innerHTML = `<h2>What is live and what is not</h2><ul>
-  <li><b>Share price:</b> tries a live Yahoo Finance quote in your browser every minute. If that is blocked, it shows the last saved price and says so in the badge (saved ${esc(g)}). The "in discussion today" strip is computed from the two latest saved closes - it changes when the daily price snapshot changes, and it is not a recommendation.</li>
+  <li><b>Share price:</b> the company you open is re-quoted every minute; every row you scroll to in the list gets the same quote when it comes into view, one request at a time. If the browser cannot reach a quote source it stops trying and the badge reads SNAPSHOT, showing the last saved close (saved ${esc(g)}).</li>
+  <li><b>In discussion today:</b> the four biggest gainers and four biggest fallers across the ${num(state.companies.length)} covered companies, computed in your browser from the two latest closes in the daily price snapshot. It moves when the snapshot is rebuilt by the scheduled GitHub Action, not tick by tick.</li>
   <li><b>Product revenue:</b> companies only publish this when they report (quarterly or yearly), so it cannot be live. US data is read straight from SEC EDGAR 10-K filings by a script; India and global companies are copied by hand from their official results releases.</li>
   <li><b>Pitch:</b> the numbers and ranking are computed, the wording is a template. It finds the weak spot, it does not know why the product is weak.</li>
-  <li><b>Coverage:</b> ${state.companies.length} companies (${state.companies.filter(c => c.totalOnly).length} of them total revenue only, with no segment split). Adding a US company is one entry in <code>scripts/config.mjs</code>.</li></ul>`;
+  <li><b>Coverage:</b> ${num(state.companies.length)} companies (${num(state.companies.filter(c => c.totalOnly).length)} of them total revenue only, with no segment split). Adding a US company is one entry in <code>scripts/config.mjs</code>.</li></ul>`;
 }
 const cur = () => state.companies.find(c => c.id === state.id);
 function renderAll() { localStorage.setItem('xray_last', state.id); renderTabs(); renderList(); renderTrending(); renderTop(); renderChart(); renderLadder(); renderSrc(); renderStats(); renderPitch(); renderHonest(); renderResearch(cur()); }
@@ -258,8 +346,10 @@ function closeNav() { document.body.classList.remove('nav-open'); }
 $('#menuBtn').addEventListener('click', () => document.body.classList.toggle('nav-open'));
 $('#backdrop').addEventListener('click', closeNav);
 document.addEventListener('click', e => {
+  const more = e.target.closest('[data-more]');
+  if (more) { state.limit += PAGE; renderList(); return; }
   const t = e.target.closest('[data-m],[data-id],[data-r],[data-s]'); if (!t) return;
-  if (t.dataset.m) { state.market = t.dataset.m; localStorage.setItem('xray_market', state.market); renderTabs(); renderList(); }
+  if (t.dataset.m) { state.market = t.dataset.m; state.limit = PAGE; localStorage.setItem('xray_market', state.market); renderTabs(); renderList(); }
   else if (t.dataset.id) { state.id = t.dataset.id; location.hash = state.id; closeNav(); renderAll(); refreshLive(state.id); window.scrollTo({ top: 0, behavior: 'smooth' }); }
   else if (t.dataset.r) { state.range = t.dataset.r === 'ytd' ? 'ytd' : +t.dataset.r; localStorage.setItem('xray_range', state.range); renderChart(); }
   else if (t.dataset.s) { state.sort = t.dataset.s; localStorage.setItem('xray_sort', state.sort); renderLadder(); }
@@ -276,9 +366,10 @@ document.addEventListener('keydown', e => {
   const n = down ? Math.min(list.length - 1, i + 1) : Math.max(0, i - 1);
   if (n === i) return;
   e.preventDefault();
+  if (n >= state.limit) { state.limit = Math.min(list.length, n + 40); renderList(); }
   state.id = list[n].id; location.hash = state.id; renderAll(); refreshLive(state.id);
 });
-$('#q').addEventListener('input', e => { state.q = e.target.value; renderList(); });
+$('#q').addEventListener('input', e => { state.q = e.target.value; state.limit = PAGE; renderList(); });
 // search: Enter opens the first match, Escape clears the box
 $('#q').addEventListener('keydown', e => {
   if (e.key === 'Enter') {
@@ -287,11 +378,12 @@ $('#q').addEventListener('keydown', e => {
     state.id = first.id; location.hash = first.id; renderAll(); refreshLive(first.id);
     e.target.blur(); window.scrollTo({ top: 0, behavior: 'smooth' });
   } else if (e.key === 'Escape') {
-    e.target.value = ''; state.q = ''; renderList(); e.target.blur();
+    e.target.value = ''; state.q = ''; state.limit = PAGE; renderList(); e.target.blur();
   }
 });
 $('#keyBtn').onclick = () => { $('#keyIn').value = localStorage.getItem('xray_td_key') || ''; $('#keyDlg').showModal(); };
 $('#keySave').onclick = () => { const v = $('#keyIn').value.trim(); v ? localStorage.setItem('xray_td_key', v) : localStorage.removeItem('xray_td_key'); setTimeout(() => refreshLive(state.id), 50); };
+let rzT; window.addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => { if (cur()) renderChart(); }, 180); });
 window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h && h !== state.id && state.companies.some(c => c.id === h)) { state.id = h; renderAll(); refreshLive(h); } });
 
 (async function init() {
@@ -303,7 +395,12 @@ window.addEventListener('hashchange', () => { const h = location.hash.slice(1); 
     if (chip) chip.textContent = `Prices: Yahoo closes · saved ${state.generated ? new Date(state.generated).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : 'unknown'}`;
     const h = location.hash.slice(1), last = localStorage.getItem('xray_last');
     state.id = state.companies.some(c => c.id === h) ? h : state.companies.some(c => c.id === last) ? last : 'AAPL';
-    renderAll(); refreshLive(state.id);
+    renderAll();
+    await refreshLive(state.id);
+    // If the first quote attempt came back empty, the browser cannot reach a quote source: leave the
+    // rows on the saved snapshot instead of firing 1,237 doomed requests.
+    if (!state.live[state.id]) liveQ.off = true;
+    renderList();
     setInterval(() => refreshLive(state.id), 60000);
   } catch (e) { $('#main').innerHTML = '<p class="err">Could not load data files. If you opened index.html straight from disk, serve the folder instead: <code>python -m http.server</code></p>'; console.error(e); }
 })();

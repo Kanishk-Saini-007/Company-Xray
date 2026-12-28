@@ -18,10 +18,10 @@
 <meta name="description" content="Compare source-linked reported revenue, inspect price snapshots and keep a company-specific research thesis. A student learning project, not investment advice.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070b11'/%3E%3Cpath d='M6 22l6-8 5 5 9-11' stroke='%237dd3fc' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='26' cy='8' r='3' fill='%23ff6b57'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=5">
-<link rel="stylesheet" href="research.css?v=5">
-<link rel="stylesheet" href="bloomberg.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="research.css?v=6">
+<link rel="stylesheet" href="bloomberg.css?v=6">
 <script>document.documentElement.dataset.theme=new URLSearchParams(location.search).get("theme")||localStorage.getItem("xray_theme")||"dark"</script>
 </head>
 <body>
@@ -40,8 +40,16 @@
 </header>
 
 <nav class="bb-nav" aria-label="Sections"><a class="live on" href="#top">Markets</a><a data-nav="US">US</a><a data-nav="India">India</a><a data-nav="Global">Global</a><a data-nav="all">All companies</a><a href="#news">News</a><a href="#news">Screener</a><span class="bb-edition" id="bbDate"></span></nav>
+<section class="bb-lead" aria-labelledby="leadTitle">
+  <div class="bb-wrap">
+    <div class="lead-hd">
+      <h2 id="leadTitle">In discussion today</h2>
+      <span class="lead-note" id="leadNote"></span>
+    </div>
+    <div class="lead-row" id="trending" aria-label="Biggest one-day movers among covered companies"></div>
+  </div>
+</section>
 <section class="bb-idx" aria-label="Market indices"><div class="bb-wrap"><div class="bb-sec"><h2>Market indices</h2><span id="tkNote"></span></div><div class="tk-row" id="tkRow"></div></div></section>
-<div class="bb-wrap"><div class="trend" id="trending" aria-label="Biggest movers among covered companies"></div></div>
 <div class="app">
   <aside class="side" id="side">
     <div class="tabs" id="tabs"></div>
@@ -77,8 +85,8 @@
 </dialog>
 <footer class="bb-foot"><div class="bb-wrap"><span>Company X-Ray is a learning project, not investment advice. Figures come from company filings and Yahoo Finance; news links open the publishers.</span><a href="https://github.com/Kanishk-Saini-007/Company-Xray" target="_blank" rel="noopener">Source on GitHub</a></div></footer>
 
-<script src="research.js?v=5"></script>
-<script src="app.js?v=5"></script>
-<script src="bb.js?v=5"></script>
+<script src="research.js?v=6"></script>
+<script src="app.js?v=6"></script>
+<script src="bb.js?v=6"></script>
 </body>
 </html>
