@@ -22,8 +22,13 @@ function renderResearch(c) {
   const el = document.querySelector('#researchCard');
   if (!el || !c) return;
   const h = v => String(v ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  // Written words for the export file; the screen uses the tighter terminal forms below.
   const number = v => v === null ? 'Not available' : v.toLocaleString('en-US', { maximumFractionDigits: 1 });
   const change = v => v === null ? 'Not available' : (v > 0 ? '+' : '') + number(v);
+  const fmt = v => v === null || v === undefined ? '\u2014' : v.toLocaleString('en-US', { maximumFractionDigits: 1 });
+  const fmtCh = v => v === null || v === undefined ? '\u2014' : (v > 0 ? '+' : '') + fmt(v);
+  const fmtPct = v => v === null || v === undefined ? '\u2014' : (v > 0 ? '+' : '') + v.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const cls = v => v === null || v === undefined ? 't-nil' : v > 0 ? 't-up' : v < 0 ? 't-dn' : '';
   const result = compareSegments(c.segments);
   const sorted = [...result.rows].sort((a,b) => (b.delta ?? -Infinity) - (a.delta ?? -Infinity));
   const key = 'xray_research_v1_' + c.id;
@@ -38,13 +43,20 @@ function renderResearch(c) {
   ];
   const appleVerified = c.id === 'AAPL' && c.period.includes('2026-09-26') && JSON.stringify(c.segments.map(s => [s.cur,s.prev])) === JSON.stringify([[254098,209586],[37929,33708],[27929,28023],[35577,35686],[123301,109158]]);
   const verification = appleVerified ? 'Input spot-check: these Apple FY2026 and FY2025 category values were checked against the linked 10-K on 5 November 2026.' : 'Source: ' + h(c.source) + ' (filed ' + h(c.filed) + '). Figures are as reported in the linked document; where a value is derived rather than printed, the entry note on this page says so.';
-  el.innerHTML = `<div class="research-heading"><div><span class="tag">SOURCE-BASED RESEARCH</span><h2>What changed in the reported business?</h2></div><a href="${h(c.sourceUrl)}" target="_blank" rel="noopener">Read the filing</a></div>
-  <p class="sub">${h(c.period)} · ${h(c.unit)} · Filed ${h(c.filed)}</p>
+  const maxAbs = Math.max(1, ...sorted.map(s => Math.abs(s.delta ?? 0)));
+  const dbar = d => d === null || d === undefined ? '' : `<span class="dbar"><i class="${d >= 0 ? 'up' : 'dn'}" style="${d >= 0 ? 'left:50%;' : 'right:50%;'}width:${(Math.abs(d) / maxAbs * 50).toFixed(1)}%"></i></span>`;
+  const periodLabel = c.periodType === 'quarter' ? 'Quarter' : 'Year';
+  el.innerHTML = `<div class="research-heading"><div><span class="tag">Source-based research</span><h2>What changed in the reported business?</h2></div><a href="${h(c.sourceUrl)}" target="_blank" rel="noopener">Read the filing \u2197</a></div>
+  <p class="sub">${h(c.period)} &middot; ${h(c.unit)} &middot; Filed ${h(c.filed)}</p>
   <p class="verification-note">${h(verification)}</p>
   <p>This compares the current and prior values in the cited filing. ${c.periodType === 'quarter' ? 'Quarterly period, compared with the prior-year quarter.' : 'Annual period, not a quarter-on-quarter comparison.'} Segment definitions can change; check the filing before treating the values as like-for-like.</p>
-  <div class="research-totals"><div><small>Comparable lines: prior</small><b>${number(result.comparable ? result.prior : null)}</b></div><div><small>Comparable lines: current</small><b>${number(result.comparable ? result.current : null)}</b></div><div><small>Net revenue change</small><b>${change(result.comparable ? result.delta : null)}</b></div><div><small>Change vs prior</small><b>${result.growth === null ? 'Not available' : change(result.growth) + '%'}</b></div></div>
-  <div class="research-scroll"><table class="research-table"><caption>Revenue change by reported line, in ${h(c.unit)}. Sorted from largest revenue increase to largest decline, not an investment ranking.</caption><thead><tr><th scope="col">Reported line</th><th scope="col">Prior</th><th scope="col">Current</th><th scope="col">Change</th><th scope="col">Growth</th></tr></thead><tbody>${sorted.map(s => `<tr><th scope="row">${h(s.name)}</th><td>${number(s.prior)}</td><td>${number(s.current)}</td><td>${change(s.delta)}</td><td>${s.growth === null ? 'Not available' : change(s.growth) + '%'}</td></tr>`).join('')}</tbody></table></div>
-  <p class="sub">${result.comparable} comparable lines${result.missing ? `; ${result.missing} excluded from totals because a value is missing` : ''}. Totals cover only the listed lines, not necessarily the whole company's consolidated revenue. Zero prior revenue has no meaningful percentage growth. These are arithmetic changes, not explanations of their cause.</p>
+  <div class="research-totals"><div><small>Comparable lines &middot; prior</small><b>${fmt(result.comparable ? result.prior : null)}</b></div><div><small>Comparable lines &middot; current</small><b>${fmt(result.comparable ? result.current : null)}</b></div><div><small>Net revenue change</small><b class="${cls(result.comparable ? result.delta : null)}">${fmtCh(result.comparable ? result.delta : null)}</b></div><div><small>Change vs prior</small><b class="${cls(result.growth)}">${result.growth === null ? '\u2014' : fmtPct(result.growth) + '%'}</b></div></div>
+  <div class="term">
+    <div class="term-bar"><span>Revenue by reported line</span><span class="tmeta"><b>${h(c.unit)}</b> &middot; ${periodLabel} &middot; sorted by change</span></div>
+    <div class="research-scroll"><table class="research-table"><caption>Revenue change by reported line, in ${h(c.unit)}. Sorted from largest revenue increase to largest decline, not an investment ranking.</caption><thead><tr><th scope="col">Reported line</th><th scope="col">Prior</th><th scope="col">Current</th><th scope="col">Change</th><th scope="col">Growth</th><th scope="col">Move</th></tr></thead><tbody>${sorted.map(s => `<tr><th scope="row">${h(s.name)}</th><td>${fmt(s.prior)}</td><td>${fmt(s.current)}</td><td class="${cls(s.delta)}">${fmtCh(s.delta)}</td><td class="${cls(s.growth)}">${fmtPct(s.growth) === '\u2014' ? '\u2014' : fmtPct(s.growth) + '%'}</td><td class="t-bar">${dbar(s.delta)}</td></tr>`).join('')}</tbody></table></div>
+    <div class="term-note"><span>${result.comparable} comparable line${result.comparable === 1 ? '' : 's'}${result.missing ? `, ${result.missing} left out of the totals for a missing value` : ''}</span><span class="legend"><span>\u2014 = not reported</span><span>bar = size of the move</span><span>not a ranking of the business</span></span></div>
+  </div>
+  <p class="sub">Totals cover only the lines listed above, not necessarily the whole company's consolidated revenue. Zero prior revenue has no meaningful percentage growth. These are arithmetic changes, not explanations of their cause.</p>
   <hr><h2>My ${h(c.name)} research thesis</h2><p class="sub">Private notes on this device. No broker connection, cloud sync, buy/sell signals or investment advice. Export a backup before clearing browser data.</p>
   <div class="research-fields">${fields.map(([id,label,placeholder]) => `<label>${label}<textarea id="research-${id}" data-field="${id}" maxlength="6000" rows="3" placeholder="${h(placeholder)}">${h(typeof note[id] === 'string' ? note[id] : '')}</textarea></label>`).join('')}</div>
   <div class="acts"><button class="ghost" id="research-export">Export research note</button><button class="ghost" id="research-clear">Clear this company's notes</button></div><p class="sub" role="status" aria-live="polite" id="research-status">${unavailable ? 'Saved notes could not be read. Export any new notes to keep a copy.' : note.updated ? 'Last saved: ' + h(new Date(note.updated).toLocaleString()) : 'No saved thesis yet.'}</p>`;

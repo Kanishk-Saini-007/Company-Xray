@@ -21,12 +21,12 @@ function renderNews() {
   document.getElementById('newsTabs').innerHTML = tabs.map(t => `<button class="${bb.tab === t ? 'on' : ''}" data-nt="${t}">${t}</button>`).join('');
   let list = bb.news.filter(n => n !== withImg);
   if (bb.tab === 'Our companies') list = list.filter(n => n.tags?.length); else if (bb.tab !== 'All') list = list.filter(n => n.region === bb.tab);
-  document.getElementById('newsGrid').innerHTML = list.slice(0, 12).map(n => newsCard(n, false)).join('') || '<p class="err">Nothing in this tab right now.</p>';
+  document.getElementById('newsGrid').innerHTML = list.slice(0, 8).map(n => newsCard(n, false)).join('') || '<p class="err">Nothing in this tab right now.</p>';
 }
 function renderScreener() {
   const mid = document.getElementById('bbMid'); if (!mid) return;
   const rows = state.companies.map(c => { const a = analyse(c); return a.weak && a.avg != null && !c.totalOnly ? { c, a } : null; }).filter(Boolean).sort((x, y) => x.a.weak.growth - y.a.weak.growth).slice(0, 9);
-  mid.innerHTML = `<h3 class="bb-h">Weak-spot screener <small>slowest segment (3%+ of revenue) across ${state.companies.length} companies</small></h3><table class="bb-tbl"><thead><tr><th>Company</th><th>Weakest segment</th><th class="r">Growth</th><th class="r">Share</th></tr></thead><tbody>${rows.map(({ c, a }) => `<tr data-id="${c.id}"><td><b>${esc(c.name)}</b><small>${esc(c.id)}</small></td><td>${esc(a.weak.name)}</td><td class="r dn">${pct(a.weak.growth)}</td><td class="r">${a.weak.share.toFixed(0)}%</td></tr>`).join('')}</tbody></table><p class="bb-fine">Click a row to open the segment ladder and the acquisition pitch. Reported figures only, periods differ by company.</p>`;
+  mid.innerHTML = `<h3 class="bb-h">Weak-spot screener <small>slowest segment (3%+ of revenue) across ${state.companies.length.toLocaleString('en-US')} companies</small></h3><table class="bb-tbl"><thead><tr><th>Company</th><th>Weakest segment</th><th class="r">Growth</th><th class="r">Share</th></tr></thead><tbody>${rows.map(({ c, a }) => `<tr data-id="${c.id}"><td><b>${esc(c.name)}</b><small>${esc(c.id)}</small></td><td>${esc(a.weak.name)}</td><td class="r num ${a.weak.growth >= 0 ? 'up' : 'dn'}">${pct(a.weak.growth)}</td><td class="r num">${a.weak.share.toFixed(0)}%</td></tr>`).join('')}</tbody></table><p class="bb-fine">Click a row to open the segment ladder and the acquisition pitch. Reported figures only, periods differ by company.</p>`;
 }
 function renderRight() {
   return;
@@ -43,9 +43,9 @@ function renderCompanyNews() {
 }
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-nt]'); if (t) { bb.tab = t.dataset.nt; renderNews(); return; }
-  const n = e.target.closest('[data-nav]'); if (n) { state.market = n.dataset.nav === 'all' ? 'All' : n.dataset.nav; renderTabs(); renderList(); document.getElementById('companyHead').scrollIntoView({ behavior: 'smooth' }); return; }
+  const n = e.target.closest('[data-nav]'); if (n) { state.market = n.dataset.nav === 'all' ? 'All' : n.dataset.nav; state.limit = 120; renderTabs(); renderList(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
   const r = e.target.closest('tr[data-id],.bb-row[data-id],.bb-tag[data-id]');
-  if (r) { state.id = r.dataset.id; location.hash = state.id; renderAll(); refreshLive(state.id); document.getElementById('companyHead').scrollIntoView({ behavior: 'smooth' }); }
+  if (r) { state.id = r.dataset.id; location.hash = state.id; renderAll(); refreshLive(state.id); window.scrollTo({ top: 0, behavior: 'smooth' }); }
 });
 (async function () {
   document.getElementById('bbDate').textContent = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
