@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T07:02:28.750Z",
+ "generated": "2026-12-31T20:12:15.827Z",
  "companies": [
   {
    "id": "AAPL",
@@ -28652,7 +28652,7 @@
    "unit": "USD million",
    "period": "Fiscal year ended 2025-12-31, total revenue only (no product or segment split)",
    "periodType": "year",
-   "source": "TARGA RESOURCES CORP. Form 10-K (SEC EDGAR)",
+   "source": "Targa Resources Corp. Form 10-K (SEC EDGAR)",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526059296/",
    "filed": "2026-02-19",
    "note": "Total revenue only: this company's tagged segment split was not added, so there is no weak-spot ranking or acquisition pitch. Figure is the 10-K \"Revenues\" value for two consecutive fiscal years, read automatically from SEC EDGAR. Sector: Energy.",
