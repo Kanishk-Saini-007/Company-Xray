@@ -1,14 +1,206 @@
 {
- "generated": "2027-01-02T01:54:28.631Z",
+ "generated": "2027-01-02T08:58:50.679Z",
  "items": [
   {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "src": "CNBC Markets",
    "region": "US",
-   "time": "2027-01-02T01:47:44.000Z",
+   "time": "2027-01-02T08:16:55.000Z",
    "img": null,
    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "tags": []
+  },
+  {
+   "title": "Embassy Office Parks REIT gets ‘Buy’ call from Motilal Oswal: What drives the bullish outlook? Check target price",
+   "link": "https://www.livemint.com/market/stock-market-news/embassy-office-parks-reit-gets-buy-call-from-motilal-oswal-what-drives-the-bullish-outlook-check-target-price-11798874086176.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T07:56:18.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/sgsh_1798876517470_haF9_1798876526049_PqNZ_f0fa21f7-5448-40f5-af7e-3e884677bab5_AYN6.png",
+   "summary": "Embassy Office Parks REIT could deliver 10% annual growth in distributions per unit through FY26–29, according to Motilal Oswal, which sees an 18% NAV upside. The brokerage cited strong demand, leasing gains, rental incr",
+   "tags": []
+  },
+  {
+   "title": "Binance Wallet suspends crypto relay services after security incident",
+   "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/binance-wallet-suspends-crypto-relay-services-after-security-incident/articleshow/137242652.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T07:53:38.000Z",
+   "img": null,
+   "summary": "Following a security incident, Relay Protocol paused operations across blockchains, prompting Binance Wallet to suspend its route and blacklist Relay’s contracts. The move blocked approval requests through the bridge. Bi",
+   "tags": []
+  },
+  {
+   "title": "Quick Heal, eMudhra, Ivalue shares surge up to 83% in December; Is it time to bet on cybersecurity stocks?Expert decodes",
+   "link": "https://www.livemint.com/market/stock-market-news/quick-heal-emudhra-ivalue-shares-surge-up-to-83-in-december-is-it-time-to-bet-on-cybersecurity-stocks-expert-decodes-11798872757338.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T07:37:44.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/Cybersecurity_Stocks_Rally_83_1798875418719_rJeN_1798875423522_uzHD_36a57541-4718-4d16-90a5-a81a03f97a33_gSXj.png",
+   "summary": "Cybersecurity stocks rallied sharply in December amid rising cyber threats and increased digital-security spending. eMudhra gained up to 82.53%, Quick Heal 56.25% and iValue Infosolutions 53.37%. Analysts say the sector ",
+   "tags": []
+  },
+  {
+   "title": "Beyond the Nifty: 10 numbers that tell India's stock market story",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T07:17:52.000Z",
+   "img": null,
+   "summary": "India's stock market crossed Rs 500 lakh crore in market capitalisation in 2026, while investor registrations, IPO fundraising and trading activity expanded. Here are 10 numbers capturing the market's evolution.",
+   "tags": []
+  },
+  {
+   "title": "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?",
+   "link": "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T07:06:20.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/nse_q3_results_dividend_1798873457564_dgwV_1798873462034_CCxf_7571ec9e-a5cc-4e34-9bdc-852f7241e035_BKUs.jpg",
+   "summary": "NSE Q3 Results 2027 date: National Stock Exchange has announced the next board meeting date to announce third quarter results. NSE quarterly results will be declared on February 9. NSE has not confirmed whether it will a",
+   "tags": []
+  },
+  {
+   "title": "Groww, MCX and Lenskart among 7 midcap stocks to gain over 60% in 2026. Check details",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/groww-mcx-and-lenskart-among-7-midcap-stocks-to-gain-over-60-in-2026-check-details/slideshow/137241873.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T06:58:57.000Z",
+   "img": null,
+   "summary": "Seven midcap stocks delivered gains of nearly 60% or more in 2026, led by Laurus Labs with a 142.51% rally. MCX and Apar Industries also posted strong returns.",
+   "tags": []
+  },
+  {
+   "title": "BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khemka",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-groww-poised-to-benefit-from-stronger-volumes-mtf-expansion-and-retail-participation-siddhartha-khemka/articleshow/137241329.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T06:41:51.000Z",
+   "img": null,
+   "summary": "Motilal Oswal sees stronger earnings prospects for BSE and Groww, driven by recovering derivatives volumes, rising retail participation, margin funding expansion and revenue diversification.",
+   "tags": []
+  },
+  {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T06:30:06.000Z",
+   "img": null,
+   "summary": "Oil traders are bracing for Monday’s reopening after US and Israeli airstrikes on Iran drove weekend West Texas Intermediate futures up nearly 8%, IG data indicated. The wider conflict threatens a region critical to glob",
+   "tags": []
+  },
+  {
+   "title": "7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T06:21:20.000Z",
+   "img": null,
+   "summary": "The Nifty IT index fell 16% in 2026, with seven of its 10 constituents ending the year in the red. Emkay Research sees varying upside potential across the laggards, while maintaining a Reduce rating on Wipro.",
+   "tags": [
+    "INFY"
+   ]
+  },
+  {
+   "title": "IPO Outlook 2027: 141 IPOs raised  ₹1.98 lakh cr in 2026, will India's record run continue? PhonePe, Razorpay in focus",
+   "link": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T06:11:08.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/IPO_Outlook_2027_Rising_Markets_1798870086986_1HSW_1798870091911_5f4G_a70e0ea2-5fc8-4695-9e9b-cbe2ace463c5_OLlD.png",
+   "summary": "India raised a record  ₹1,97,887 crore through 141 mainboard IPOs in 2026, with fresh capital accounting for nearly half of proceeds. About  ₹2 lakh crore in offerings await approval, setting up a potentially busy 2027 f",
+   "tags": []
+  },
+  {
+   "title": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch",
+   "link": "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T05:49:38.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/ipo_1798868759609_DD2T_1798868774497_9Hy8_4db63bd3-5f8f-47af-96bd-5ec7778756a9_wDj7.png",
+   "summary": "Anthropic’s stock performance, upcoming share-sale eligibility and rising computing costs will test investor demand and profitability. Its results could offer a valuation benchmark for OpenAI, which is preparing for a po",
+   "tags": []
+  },
+  {
+   "title": "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T05:22:46.000Z",
+   "img": null,
+   "summary": "Six Nifty 500 stocks gained over 10% during the week despite a marginal decline in the benchmark index. Emami led the rally, followed by Tenneco Clean Air India.",
+   "tags": []
+  },
+  {
+   "title": "IT stocks to buy in 2027: Nomura’s top stock picks with up to 67% upside potential",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-to-buy-in-2027-nomuras-top-stock-picks-with-up-to-67-upside-potential/slideshow/137239838.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T04:56:12.000Z",
+   "img": null,
+   "summary": "Nomura has picked TCS, Infosys, Coforge and Sagility among its preferred IT stocks for 2027, with target prices indicating upside potential of up to 67% from current levels.",
+   "tags": []
+  },
+  {
+   "title": "2027 Market Outlook: SAHI’s Gaurav Arora on top investment themes, hidden opportunities and sectors to watch on D-Street",
+   "link": "https://www.livemint.com/market/stock-market-news/2027-market-outlook-sahi-s-gaurav-arora-on-top-investment-themes-hidden-opportunities-and-sectors-to-watch-on-dstreet-11798862702447.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T04:48:28.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/2027_Market_Outlook_with_Gaurav_Arora_179886511775_1798865128641_698v_1798865128869_3Jhk_a226ad81-a423-44c6-9b9b-f26539bac9a1_eOdI.png",
+   "summary": "SAHI’s Gaurav Arora expects 2027 markets to improve after a volatile start, supported by recovering earnings, lower valuations and a possible return of foreign investors. He favors banks, financials, infrastructure and e",
+   "tags": []
+  },
+  {
+   "title": "Energy Markets in 2026: Geopolitical shocks, supply disruptions and the outlook for 2027",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
+   "src": "Economic Times",
+   "region": "India",
+   "time": "2027-01-02T04:46:23.000Z",
+   "img": null,
+   "summary": "Geopolitical tensions in West Asia drove Brent crude from $61 to $126 in 2026, while US natural gas remained relatively subdued. Recovering supplies and weaker demand could weigh on oil prices in 2027, with the EIA forec",
+   "tags": []
+  },
+  {
+   "title": "Bitcoin’s 2027 comeback: What could revive crypto markets after a bruising year | Experts flag 3 triggers to watch for",
+   "link": "https://www.livemint.com/market/cryptocurrency/bitcoins-2027-comeback-what-could-revive-crypto-markets-after-a-bruising-year-experts-flag-3-triggers-to-watch-for-11798860746958.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T04:20:43.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/bit_1798862869534_ohir_1798862885990_bm1b_ae2720cd-7a56-423c-9df6-54d8a390317c_wNIA.png",
+   "summary": "Crypto’s 2027 recovery may depend on interest-rate expectations, Bitcoin regaining key price thresholds, and credible upgrades to counter quantum and AI security risks. Industry leaders say practical blockchain adoption ",
+   "tags": []
+  },
+  {
+   "title": "Urban Co, Eternal shares: Top 2 stocks to buy on Mon; check expected returns, stop loss, target price by Chandan Taparia",
+   "link": "https://www.livemint.com/market/stock-market-news/urban-co-eternal-shares-top-2-stocks-to-buy-on-mon-check-expected-returns-stop-loss-target-price-by-chandan-taparia-11798860709607.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T04:00:26.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/Chandan_Taparia_1788834234050_af1895d2-d413-4eaa-9_1798862101285_Ne81_1798862101495_MXN9_c06d24ea-7ea2-427e-a5aa-b417257d34ec_P9ph.png",
+   "summary": "Nifty 50, Sensex edged lower as Brent crude jumped 7% above $90 a barrel amid heightened Iran war tensions.The Nifty 50 closed at 25,275.50 and the Sensex at 82,154.55. Analyst Chandan Taparia recommended Urban Company a",
+   "tags": []
+  },
+  {
+   "title": "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
+   "link": "https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T02:52:31.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg",
+   "summary": "Bitcoin dropped below $50,000 on Monday after the US launched an airstrike on military sites in Cuba, adding geopolitical risks to an already fragile market for digital assets.",
+   "tags": []
+  },
+  {
+   "title": "The Iran war reignites. Markets face a rocky start to 2027.",
+   "link": "https://www.livemint.com/market/stock-market-news/the-iran-war-reignites-markets-face-a-rocky-start-to-2027-11798855097578.html",
+   "src": "Mint",
+   "region": "India",
+   "time": "2027-01-02T02:00:44.000Z",
+   "img": "https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/IRAN-US-ISRAEL-WAR-0_1798855152004_HPI0_1798855158111_2KSU_398ed3ad-2c70-4203-93eb-da12d6abb1b8_zgiK.jpg",
+   "summary": "Investors had already begun pricing in the possibility of renewed hostilities on Thursday.",
    "tags": []
   },
   {
@@ -367,16 +559,6 @@
    "tags": []
   },
   {
-   "title": "Mrs Bectors Food Specialities Shares: Motilal Oswal sees 17% returns in FMCG stock as firm targets 2x revenue by 2031",
-   "link": "https://www.livemint.com/market/stock-market-news/mrs-bectors-food-specialities-shares-motilal-oswal-sees-17-returns-in-fmcg-stock-as-firm-targets-2x-revenue-by-2031-11798785339335.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T06:47:55.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/mrs_bectors_food_stock_1798786029873_mRKO_1798786034756_GYjl_86158386-3384-438c-8f02-832cb2cadb44_UyfE.jpg",
-   "summary": "Motilal Oswal said that Mrs Bectors Food Specialities has set an ambition to double revenue by 2031, implying a 15% CAGR, in line with its guidance of mid-teen growth. It said that the coimpany is building a bakery-led b",
-   "tags": []
-  },
-  {
    "title": "Why it's getting easier to end your subscriptions",
    "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
    "src": "BBC News",
@@ -417,26 +599,6 @@
    "tags": []
   },
   {
-   "title": "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio?",
-   "link": "https://www.livemint.com/market/stock-market-news/after-33-rally-in-week-small-cap-power-stock-ujaas-energy-hits-20-upper-circuit-today-check-target-returns-11798781258383.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T06:06:11.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/Ijaas_1798783524756_n6WI_1798783524884_Qwkj_ec9eecf6-3808-47b8-b94c-ba85d275887f_Tmf9.png",
-   "summary": "Small-cap multibagger stock: Ujaas Energy share price opened at  ₹152.20 apiece on NSE today, as compared to previous close of  ₹149.23 on Thursday and touched an intraday high of179.07 on January 1.",
-   "tags": []
-  },
-  {
-   "title": "Waaree Renewable Technologies stock jumps 13.6% after 40% decline in six months - What's sparking sudden rebound?",
-   "link": "https://www.livemint.com/market/stock-market-news/waaree-renewable-technologies-stock-jumps-13-6-after-40-decline-in-six-months-whats-sparking-sudden-rebound-11798781620101.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T06:04:39.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Waaree_Renewable_Tech_1798783440485_ODf7_1798783440634_pcuf_8edc6753-0f2a-447d-8006-9c9e9ade72ae_yY1g.png",
-   "summary": "Waaree Renewable Technologies rose more than 13% in Friday intraday trading, recovering some recent losses amid reports the government may launch a second phase of its rooftop solar scheme with an allocation of around  ₹",
-   "tags": []
-  },
-  {
    "title": "Why are Anthropic shares falling? 10 things investors need to know",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/slideshow/137217659.cms",
    "src": "Economic Times",
@@ -447,16 +609,6 @@
    "tags": []
   },
   {
-   "title": "NSE market cap rises by 6% to  ₹501 lakh crore in 2026 despite Nifty's 3% fall: Key highlights",
-   "link": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T05:56:35.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/nse_market_cap_1798782888784_OTZT_1798782894814_R8RU_6725e59e-9343-42e4-991d-37b265429ac6_2PwX.jpg",
-   "summary": "NSE market cap increased by 5.9% in 2026 to  ₹501 lakh crore, despite the benchmark Nifty 50 declining 3.1%. In 2025, the NSE market capitalisation was  ₹474 lakh crore.",
-   "tags": []
-  },
-  {
    "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24%",
    "link": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms",
    "src": "Economic Times",
@@ -464,38 +616,6 @@
    "time": "2027-01-01T05:50:00.000Z",
    "img": null,
    "summary": "Gold surged nearly 75% in 2025 and hit record highs in January 2026, but had surrendered almost 30% by December. Defensive stocks, typically valued for steady earnings, also struggled through 2026 across technology, cons",
-   "tags": []
-  },
-  {
-   "title": "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors",
-   "link": "https://www.livemint.com/market/shares-of-polycab-have-corrected-25-30-from-recent-peak-what-lies-ahead-for-investors-11798697637947.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T05:46:29.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Polycab_1798781491899_tcrG_1798781492064_7GHB_1e29623b-15c7-4e08-84a9-ea4dfc397a36_PMDe.png",
-   "summary": "Polycab’s 25–30% share-price decline reflects valuation compression and concerns over copper-led destocking, slower volume growth, and new competition from UltraTech, rather than weakening reported results.",
-   "tags": []
-  },
-  {
-   "title": "US stock markets prediction: Will Dow Jones, S&P 500, Nasdaq face more selling in 2027? Forecast by experts on New Year",
-   "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-dow-jones-sp-500-nasdaq-2027-experts-11798779466854.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T05:42:48.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/US_stock_market_dow_jones_1798781333597_ANE8_1798781337326_SUxt_891cbee4-fd92-4ef8-8a94-4e5ae78ba352_P8vv.png",
-   "summary": "US stock market: Wall Street ended 2026 on a weak note as rising crude oil prices and US Treasury yields triggered selling. Will the Dow Jones, S&amp;P 500 and Nasdaq see more selling in 2027? Experts weigh in.",
-   "tags": [
-    "DOW"
-   ]
-  },
-  {
-   "title": "Ashok Leyland vs Maruti Suzuki vs Bajaj Auto vs Hero MotoCorp: Best auto stock to buy? Experts' views, target, stop-loss",
-   "link": "https://www.livemint.com/market/stock-market-news/ashok-leyland-vs-maruti-suzuki-vs-bajaj-auto-vs-hero-motocorp-best-auto-stock-to-buy-experts-views-target-stoploss-11798778132070.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T05:41:43.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Auto_Stocks_to_Buy_Today_Maruti_Hero_MotoCorp_1798778577882_SRfb_1798778578109_7YdJ_8bdc7a25-ff3d-48fa-9c59-01a8cc2cf713_N1Vw.png",
-   "summary": "Ashok Leyland vs Maruti Suzuki vs Bajaj Auto vs Hero MotoCorp: Experts believe Hero MotoCorp shares are available at the cheapest earnings multiple",
    "tags": []
   },
   {
@@ -519,16 +639,6 @@
    "tags": []
   },
   {
-   "title": "JBM Auto share price today jumps 7% on heavy volumes, stock defies 55% six-month slump - What’s driving the rally?",
-   "link": "https://www.livemint.com/market/stock-market-news/jbm-auto-share-price-today-jumps-7-on-heavy-volumes-stock-defies-55-six-month-slump-what-s-driving-the-rally-11798777229774.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T05:04:11.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/JBM_Auto_1798779769174_t1J2_1798779769305_esC7_81ab1c9e-fecc-44c2-bb1b-d6018d423662_3LRx.png",
-   "summary": "JBM Auto shares surged nearly 8.7% to  ₹470.05 in Friday intraday trading as volumes spiked, including an 8,758% jump in the one-week average volume difference. The stock was still down about 35% over six months.",
-   "tags": []
-  },
-  {
    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
    "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
    "src": "CNBC Markets",
@@ -539,16 +649,6 @@
    "tags": []
   },
   {
-   "title": "Real estate stock: Why does Motilal Oswal see 49% upside in this Aditya Birla Group company? Name changed in 2024",
-   "link": "https://www.livemint.com/market/stock-market-news/real-estate-stock-why-does-motilal-oswal-see-49-upside-in-this-aditya-birla-group-company-name-changed-in-2024-11798778819042.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T04:56:24.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/aditya_birla_real_estate_stock_1798779336510_nwhL_1798779342908_BKck_ded74910-02a1-4ccf-92a4-54657f2abcf9_Nmaa.jpg",
-   "summary": "Stock to buy for long term: Motilal Oswal has recommended buy rating on Aditya Birla Real Estate stock. Notably, Century Textiles's name was changed to Aditya Birla Real Estate in 2024. The company sold its paper busines",
-   "tags": []
-  },
-  {
    "title": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
    "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-pl-capital-selects-sona-blw-kei-industries-3-others-as-its-top-technical-picks-for-new-year/slideshow/137216183.cms",
    "src": "Economic Times",
@@ -556,16 +656,6 @@
    "time": "2027-01-01T04:55:51.000Z",
    "img": null,
    "summary": "PL Capital has named five Indian stocks as picks for 2027: Archean Chemicals, KEI Industries, Ramkrishna Industries, Sona Blw Precision Forgings and Zensar Technologies. The recommendations draw on chart patterns, suppor",
-   "tags": []
-  },
-  {
-   "title": "36% crash in a month! Patanjali Foods shares rebound after falling 6% today | Should you buy, sell or hold?",
-   "link": "https://www.livemint.com/market/stock-market-news/36-crash-in-a-month-patanjali-foods-shares-rebound-after-falling-6-today-should-you-buy-sell-or-hold-11798776871347.html",
-   "src": "Mint",
-   "region": "India",
-   "time": "2027-01-01T04:47:29.000Z",
-   "img": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/patanjail_1798778822930_0wxU_1798778823049_xLew_72fb5de1-9143-4c04-a095-0c12ada4b25d_8NYV.png",
-   "summary": "The stock opened at  ₹252 apiece on the NSE, against its previous close of  ₹254 on Thursday. During the session, it touched an intraday high of  ₹254.65 and a low of  ₹252.",
    "tags": []
   },
   {
@@ -716,96 +806,6 @@
    "time": "2026-12-31T20:07:56.000Z",
    "img": null,
    "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "tags": []
-  },
-  {
-   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T19:29:07.000Z",
-   "img": null,
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "tags": []
-  },
-  {
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T19:21:31.000Z",
-   "img": null,
-   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "tags": []
-  },
-  {
-   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T18:06:35.000Z",
-   "img": null,
-   "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-   "tags": []
-  },
-  {
-   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T17:45:33.000Z",
-   "img": null,
-   "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-   "tags": []
-  },
-  {
-   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T17:37:44.000Z",
-   "img": null,
-   "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-   "tags": []
-  },
-  {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T17:03:21.000Z",
-   "img": null,
-   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "tags": []
-  },
-  {
-   "title": "Energy investing outlook for 2027: Four themes to watch",
-   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T17:02:05.000Z",
-   "img": null,
-   "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-   "tags": []
-  },
-  {
-   "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms",
-   "src": "Economic Times",
-   "region": "India",
-   "time": "2026-12-31T16:43:31.000Z",
-   "img": null,
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-   "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-   "src": "CNBC Markets",
-   "region": "US",
-   "time": "2026-12-31T16:20:58.000Z",
-   "img": null,
-   "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
    "tags": []
   }
  ]
